@@ -2,53 +2,610 @@
 :root{--ink:#202c3b;--muted:#64748b;--line:#e2e8f0;--red:#bd252d;--redsoft:#fff0f0;--green:#167653;--bg:#f5f7fa;--nav:#182431}*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #bf3842;outline-offset:2px}h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:-.6px}h2{font-size:17px}h3{font-size:15px}p{line-height:1.55}small,.muted{color:var(--muted)}a{color:var(--red)}.shell{display:grid;grid-template-columns:252px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:var(--nav);color:#d5dce6;display:flex;flex-direction:column;padding:22px 14px;overflow:auto}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:23px;letter-spacing:.4px;color:#fff}.brandmark{height:39px;width:39px;border-radius:10px;background:#c82f37;display:grid;place-items:center;color:#fff;font-size:24px}.brand small{display:block;color:#a8b6c7;font-size:10px;letter-spacing:1.5px;font-weight:600;margin-top:3px}.navlabel{font-size:10px;color:#95a5b8;letter-spacing:1.4px;font-weight:700;margin:25px 12px 8px}.navbtn{display:flex;align-items:center;gap:11px;width:100%;text-align:left;color:#d6dfeb;background:none;border:0;padding:12px 11px;border-radius:7px;margin:3px 0;line-height:1.35}.navbtn:hover{background:#2a3949}.navbtn.active{background:#a9252e;color:white}.navbtn .uc{font-size:10px;min-width:32px;font-weight:700;opacity:.8}.navfoot{margin-top:auto;padding:17px 10px 0;border-top:1px solid #394657;font-size:11px;color:#a8b6c7;line-height:1.6}.workspace{min-width:0}.topbar{height:69px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 29px;gap:15px}.crumb{color:var(--muted);font-size:13px}.profile{display:flex;align-items:center;gap:10px}.avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--redsoft);color:var(--red);font-weight:700}.content{padding:28px 30px 45px;max-width:1550px;margin:auto}.pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:22px}.eyebrow{color:var(--red);font-weight:700;font-size:11px;letter-spacing:1.4px;margin-bottom:7px}.subtitle{margin-top:7px;color:var(--muted)}.tag,.pill{display:inline-flex;align-items:center;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:600;background:#edf2f7;color:#526071;white-space:nowrap}.pill.ok{background:#e9f6ef;color:#167653}.pill.warn{background:#fff4d9;color:#946311}.pill.bad{background:#fde9e9;color:#b4232d}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px;box-shadow:0 2px 5px #1c263a05}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.metric{padding:20px;background:white;border:1px solid var(--line);border-radius:12px}.metric strong{display:block;font-size:26px;margin-top:9px;letter-spacing:-.7px}.metric span{color:var(--muted);font-size:12px}.row{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}.grow{flex:1;min-width:155px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:13px;min-width:0}.field label{font-weight:600;font-size:12px}.field input,.field select,.field textarea,input.inline,select.inline{width:100%;border:1px solid #cfd8e3;border-radius:7px;padding:10px 11px;min-height:40px;background:white;color:var(--ink)}.field textarea{min-height:75px;resize:vertical}.field input:read-only{background:#f0f3f7}.field.check{flex-direction:row;align-items:center;gap:8px}.field.check input{width:17px;min-height:17px;accent-color:var(--red)}.btn{border:1px solid #ccd5df;border-radius:7px;background:white;color:var(--ink);padding:10px 14px;font-weight:600;white-space:nowrap}.btn:hover{background:#f0f3f7}.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn.primary:hover{background:#9e1c25}.btn.soft{background:#fff1f1;border-color:#f5d5d5;color:var(--red)}.btn.small{padding:6px 10px;font-size:12px}.btn.danger{color:#b4232d}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap}.toolbar input{max-width:360px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th{text-align:left;padding:12px;background:#f3f5f8;color:#516174;font-size:11px;letter-spacing:.3px;font-weight:700}td{padding:13px 12px;border-top:1px solid var(--line);vertical-align:middle}td.wrap{white-space:normal;min-width:180px}tr:hover td{background:#fafbfd}.empty{padding:25px;text-align:center;color:var(--muted)}.notice{border:1px solid #dbe5ef;background:#f5f9fc;border-radius:8px;padding:12px 14px;margin-bottom:15px;color:#43566b;line-height:1.6}.notice.ok{background:#edf8f1;border-color:#cce9d8;color:#176d4b}.notice.bad{background:#fff1f1;border-color:#f4d1d1;color:#a7242d}.notice.warn{background:#fff8e9;border-color:#f3e2b4;color:#845a15}.steps{display:flex;gap:0;align-items:center;flex-wrap:wrap;margin:0 0 18px}.step{padding:9px 13px;border:1px solid var(--line);background:white;font-size:12px;border-radius:7px;margin-right:6px;margin-bottom:5px;color:var(--muted)}.step.active{color:var(--red);background:var(--redsoft);border-color:#eec4c6;font-weight:700}.step.done{color:var(--green);background:#eaf7ef}.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:18px}.total{font-size:25px;font-weight:800;color:var(--red);padding:12px 0}.line{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.tile{border:1px solid var(--line);border-radius:9px;background:white;padding:18px;text-align:left;color:var(--ink);display:flex;flex-direction:column;gap:9px;min-height:125px}.tile:hover{border-color:#d69397;box-shadow:0 2px 8px #9e1c2511}.tile .tilecode{color:var(--red);font-size:11px;font-weight:700}.tile p{font-size:12px;color:var(--muted)}.hero{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:25px;margin-bottom:22px}.hero h1{margin-bottom:8px}.timeline{border-left:2px solid #dbe4ed;margin:12px 0 0 8px;padding-left:22px}.event{position:relative;padding:0 0 18px}.event:before{content:'';position:absolute;left:-29px;top:3px;border:3px solid #fff;background:var(--red);width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1px #e4a5a9}.event p{font-size:13px;margin-top:5px}.login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:white}.loginleft{background:#182431;color:white;display:flex;flex-direction:column;justify-content:space-between;padding:55px;position:relative;overflow:hidden}.loginleft:after{content:'';position:absolute;width:440px;height:440px;border:1px solid #ffffff13;right:-130px;bottom:-170px;border-radius:50%;box-shadow:0 0 0 55px #ffffff05,0 0 0 110px #ffffff04;pointer-events:none}.loginleft h1{font-size:42px;line-height:1.16;max-width:500px;margin-bottom:22px}.loginleft p{color:#b8c6d6;max-width:500px}.loginright{display:grid;place-items:center;padding:40px}.loginbox{max-width:440px;width:100%}.loginbox h1{font-size:30px;margin-bottom:6px}.loginbox .field{margin-bottom:17px}.demo{margin-top:22px;background:#f5f7fa;border:1px solid var(--line);padding:15px;border-radius:10px}.demo .btn{font-size:12px}.modalbg{position:fixed;inset:0;background:#0f172a77;display:flex;align-items:center;justify-content:center;padding:24px;z-index:10}.modal{width:min(760px,100%);max-height:90vh;overflow:auto;background:white;border-radius:14px;padding:23px;box-shadow:0 12px 60px #0004}.toast{position:fixed;right:25px;bottom:25px;z-index:20;max-width:440px;background:#263646;color:white;padding:14px 18px;border-radius:9px;box-shadow:0 6px 24px #0003}.toast.bad{background:#a6242c}.toast.ok{background:#176d4b}.hidden{display:none!important}.bar{height:9px;border-radius:8px;background:#e9edf3;overflow:hidden;margin-top:6px}.bar span{display:block;height:100%;background:var(--red);border-radius:8px}.footertext{color:var(--muted);font-size:11px;margin-top:18px}.num{font-variant-numeric:tabular-nums} @media(max-width:1000px){.shell{grid-template-columns:200px 1fr}.content{padding:22px 18px}.grid4,.grid3{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.loginleft{padding:35px}.loginleft h1{font-size:32px}}@media(max-width:680px){.shell,.login{display:block}.sidebar{position:relative;height:auto}.navfoot{display:none}.navlabel{margin-top:12px}.navbtn{padding:8px}.content{padding:15px}.topbar{padding:10px;height:auto}.grid2,.grid3,.grid4{grid-template-columns:1fr}.loginleft{padding:24px}.loginleft h1{margin-top:20px;font-size:25px}.loginright{padding:24px}.pagehead{flex-direction:column}}
 </style></head><body><div id="app"></div><div id="modalroot"></div><div id="toast" class="toast hidden" role="status"></div><script>
 'use strict';
-const KEY='sunhouse_internal_v1', $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), money=x=>Number(x).toLocaleString('vi-VN')+' ₫', date=x=>x?new Date(x).toLocaleString('vi-VN'):'—', today=()=>dayOf(now()), now=()=>new Date().toISOString(), norm=x=>String(x??'').trim().toLocaleLowerCase('vi'), match=(x,q)=>norm(x).includes(norm(q)), clone=x=>JSON.parse(JSON.stringify(x)), integer=x=>Number.isInteger(x)&&x>=0, roleNames={sales:'Nhân viên bán hàng',warehouse:'Nhân viên kho',service:'Nhân viên dịch vụ',manager:'Quản lý cửa hàng'}, rights={sales:['01','02','03','08','14'],warehouse:['03','04','05','12'],service:['10','11','14','15'],manager:['06','07','09','12']}, names={'01':'Tra cứu sản phẩm','02':'Lập hóa đơn','03':'Kiểm tra tồn kho','04':'Nhập kho','05':'Xác nhận giao hàng','06':'Xem báo cáo','07':'Quản lý tài khoản và phân quyền','08':'Quản lý khách hàng','09':'Quản lý sản phẩm','10':'Tiếp nhận bảo hành','11':'Cập nhật và trả bảo hành','12':'Kiểm kê và điều chỉnh tồn','13':'Đăng nhập','14':'Tra cứu và đối chiếu hóa đơn','15':'Tra cứu tiến độ bảo hành'}, desc={'01':'Tìm theo mã, tên, nhóm; xem thông số và so sánh mẫu.','02':'Tạo nháp, kiểm tra tồn, xác nhận thanh toán và hoàn tất.','03':'Xác minh số lượng khả dụng, trạng thái bán và khóa kiểm kê.','04':'Đối chiếu hàng thực nhận với chứng từ nguồn và xác nhận nhập.','05':'Xác nhận bàn giao theo phiếu xuất, không trừ tồn lần nữa.','06':'Tổng hợp doanh thu, hàng bán và tồn hiện tại.','07':'Tạo, cập nhật, khóa/mở tài khoản và phân quyền nội bộ.','08':'Tra cứu hồ sơ khách, lịch sử mua và cập nhật khi được đồng ý.','09':'Quản lý danh mục, giá bán và trạng thái kinh doanh.','10':'Đối chiếu căn cứ mua và lập phiếu bảo hành.','11':'Xác minh và cập nhật theo đúng thứ tự, đến khi trả hàng.','12':'Khóa phạm vi, kiểm đếm, duyệt và áp dụng điều chỉnh tồn.','13':'Xác thực tài khoản nội bộ và mở phiên theo vai trò.','14':'Tra cứu, xác minh chứng từ bán; không sửa hóa đơn gốc.','15':'Xác minh người yêu cầu trước khi cung cấp lịch sử bảo hành.'};
-// Hash đơn giản cho mô phỏng offline, KHÔNG phải cơ chế bảo mật thực tế.
-function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
-function seed(){const t=now(), products=[['SP001','Nồi cơm điện SUNHOUSE SHD8602','Nồi cơm điện','1.8 L · 700 W',890000,24],['SP002','Bếp từ SUNHOUSE SHD6800','Bếp điện','2000 W · Mặt kính',1290000,18],['SP003','Ấm siêu tốc SUNHOUSE SHD1182','Ấm đun','1.8 L · 1500 W',329000,32],['SP004','Máy xay sinh tố SUNHOUSE SHD5112','Máy xay','1.2 L · 350 W',679000,12],['SP005','Nồi chiên không dầu SUNHOUSE SHD4026','Nồi chiên','6 L · 1700 W',1990000,8],['SP006','Quạt điều hòa SUNHOUSE SHD7727','Quạt','Chưa có',2890000,0],['SP007','Bếp hồng ngoại SUNHOUSE SHD6011','Bếp điện','2000 W',799000,5]].map(([id,name,group,spec,price,stock])=>({id,name,group,spec,price,stock,active:id!=='SP007'}));const users=[['banhang','Nguyễn Minh Anh','sales'],['kho','Trần Quốc Huy','warehouse'],['dichvu','Lê Thu Hà','service'],['quanly','Phạm Hoàng Nam','manager']].map(([id,name,role])=>({id,name,role,active:true,pass:hash('123456')})); const customers=[{id:'KH001',name:'Nguyễn Văn An',phone:'0901234567',address:'TP. Hồ Chí Minh'},{id:'KH002',name:'Trần Thị Lan',phone:'0912345678',address:'TP. Hồ Chí Minh'}];const inv={id:'HD0001',status:'Hoàn tất',customer:'KH001',customerName:'Nguyễn Văn An',customerPhone:'0901234567',lines:[{id:'SP001',name:products[0].name,qty:1,price:890000}],total:890000,paid:890000,method:'Tiền mặt',created:t,completed:t,by:'banhang',exportId:'PX0001',paymentId:'TT0001'};return {products,users,customers,invoices:[inv],payments:[{id:'TT0001',invoice:'HD0001',amount:890000,method:'Tiền mặt',time:t}],exports:[{id:'PX0001',invoice:'HD0001',status:'Chờ giao',history:[]}],receipts:[],counts:[],warranties:[],checks:[],audit:[{time:t,by:'Hệ thống',text:'Khởi tạo dữ liệu minh họa'}],seq:{HD:1,PX:1,TT:1,PN:0,KK:0,BH:0,KH:2}}}
-let state,storageWarning='';try{const saved=localStorage.getItem(KEY);state=saved?JSON.parse(saved):seed();if(!saved)localStorage.setItem(KEY,JSON.stringify(state))}catch(e){state=seed();storageWarning='Không truy cập được dữ liệu lưu trên trình duyệt. Các thao tác lưu sẽ bị từ chối nếu bộ nhớ không khả dụng.'}let userId=null,page='13',ui={};
-function current(){return state.users.find(u=>u.id===userId&&u.active)}function allowed(code){return code==='13'||!!current()&&(code==='home'||rights[current().role].includes(code))}function guard(code){if(!allowed(code))throw Error('Từ chối: tài khoản không có quyền thực hiện chức năng này.')}function id(s,p){return p+String(++s.seq[p]).padStart(4,'0')}function audit(s,text){s.audit.unshift({time:now(),by:userId||'Hệ thống',text})}function transact(code,fn){try{guard(code);const next=clone(state);const result=fn(next);localStorage.setItem(KEY,JSON.stringify(next));state=next;return {ok:true,result}}catch(e){toast(e.message||'Không thể lưu dữ liệu. Không thay đổi chứng từ hoặc tồn kho.','bad');return {ok:false}}}function prod(s,p){return s.products.find(x=>x.id===p)}function locked(s,p){return s.counts.some(c=>['Đang kiểm kê','Chờ duyệt','Đã duyệt','Yêu cầu làm rõ'].includes(c.status)&&c.items.some(i=>i.id===p.id))}function stockCheck(s,pid,q){let p=prod(s,pid);if(!p||!integer(q)||q===0)return {ok:false,reason:'Mã hoặc số lượng không hợp lệ.'};if(!p.active)return {ok:false,reason:'Sản phẩm ngừng bán.'};if(locked(s,p))return {ok:false,reason:'Phạm vi đang khóa kiểm kê.'};if(p.stock<q)return {ok:false,reason:'Không đủ tồn khả dụng.'};return {ok:true,reason:'Đủ tồn khả dụng.'}}function toast(t,kind='ok'){const e=$('toast');e.textContent=t;e.className='toast '+kind;clearTimeout(toast.timer);toast.timer=setTimeout(()=>e.className='toast hidden',4500)}function assert(v,t){if(!v)throw Error(t)}function val(k){return $(k)?.value.trim()??''}function num(k){const v=val(k);return v===''?NaN:Number(v)}function checked(k){return !!$(k)?.checked}function modal(title,body){$('modalroot').innerHTML=`<div class="modalbg" onclick="if(event.target===this)closeModal()"><section class="modal" role="dialog" aria-modal="true"><div class="cardhead"><h2>${esc(title)}</h2>${btn('Đóng','closeModal()','small')}</div>${body}</section></div>`}function closeModal(){$('modalroot').innerHTML=''}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-const btn=(label,action,cls='',disabled=false)=>`<button type="button" class="btn ${cls}" onclick="${esc(action)}" ${disabled?'disabled':''}>${esc(label)}</button>`, field=(id,label,value='',type='text',extra='')=>`<div class="field"><label for="${id}">${esc(label)}</label><input id="${id}" type="${type}" value="${esc(value)}" ${extra}></div>`, area=(id,label,value='')=>`<div class="field"><label for="${id}">${esc(label)}</label><textarea id="${id}">${esc(value)}</textarea></div>`, select=(id,label,opts,value='',extra='')=>`<div class="field"><label for="${id}">${esc(label)}</label><select id="${id}" ${extra}>${opts.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return `<option value="${esc(v)}" ${String(v)===String(value)?'selected':''}>${esc(l)}</option>`}).join('')}</select></div>`, check=(id,label,value=false)=>`<div class="field check"><input id="${id}" type="checkbox" ${value?'checked':''}><label for="${id}">${esc(label)}</label></div>`, notice=(t,c='')=>`<div class="notice ${c}">${esc(t)}</div>`, pill=(x,c='')=>`<span class="pill ${c}">${esc(x)}</span>`, status=x=>pill(x,['Hoàn tất','Đã giao','Đã duyệt','Đã trả','Đã xác nhận','Đã áp dụng','Đang bán','Hoạt động','Có kết quả'].includes(x)?'ok':['Ngừng bán','Khóa','Từ chối'].includes(x)?'bad':'warn'), table=(headers,rows)=>`<div class="tablewrap"><table><thead><tr>${headers.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${rows.length?rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join(''):`<tr><td class="empty" colspan="${headers.length}">Không có dữ liệu phù hợp.</td></tr>`}</tbody></table></div>`, card=(title,body,action='')=>`<section class="card"><div class="cardhead"><h2>${esc(title)}</h2>${action}</div>${body}</section>`, metric=(label,v,note='')=>`<div class="metric"><span>${esc(label)}</span><strong>${esc(v)}</strong><small>${esc(note)}</small></div>`, productOpts=()=>[['','— Chọn sản phẩm —'],...state.products.map(p=>[p.id,p.id+' · '+p.name])], customerOpts=()=>[['','Khách lẻ / không tạo hồ sơ'],...state.customers.map(c=>[c.id,c.id+' · '+c.name+' · '+c.phone])], act=(f,x)=>`${f}(${JSON.stringify(x)})`, timeline=events=>events.length?`<div class="timeline">${events.map(e=>`<div class="event"><strong>${esc(e.status||e.text)}</strong><p>${esc(date(e.time))} · ${esc(e.by||'')}<br>${esc(e.note||'')}${e.appointment?' · Hẹn: '+esc(date(e.appointment)):''}</p></div>`).join('')}</div>`:notice('Chưa có lịch sử.');
-function go(code){if(!allowed(code)){toast('Không có quyền truy cập.','bad');return}closeModal();page=code;ui={};render();window.scrollTo(0,0)}function logout(){userId=null;page='13';ui={};closeModal();render()}function login(){let u=state.users.find(x=>norm(x.id)===norm(val('username')));if(!u||!u.active||u.pass!==hash($('password').value)){ $('loginerror').innerHTML=notice('Đăng nhập thất bại. Tài khoản hoặc mật khẩu không hợp lệ, hoặc tài khoản đã khóa.','bad');return}userId=u.id;page='home';ui={};render()}function fillDemo(id){$('username').value=id;$('password').value='123456';$('password').focus()}
-function brand(){return `<div class="brand"><span class="brandmark">S</span><div>SUNHOUSE<small>QUẢN LÝ NỘI BỘ</small></div></div>`}function loginView(){return `<div class="login"><section class="loginleft">${brand()}<div><div class="eyebrow" style="color:#ffadb2">HỆ THỐNG QUẢN LÝ CỬA HÀNG</div><h1>Vận hành hiệu quả.<br>Quản lý tập trung.</h1><p>Quản lý bán hàng, kho hàng, bảo hành và danh mục trên cùng một hệ thống nội bộ.</p><div style="margin-top:28px;display:flex;gap:8px;flex-wrap:wrap">${['Bán hàng','Kho hàng','Dịch vụ','Quản lý'].map(s=>`<span style="padding:8px 12px;border:1px solid #ffffff35;border-radius:6px;font-size:12px">${s}</span>`).join('')}</div></div><p style="font-size:12px">SUNHOUSE / Prototype đồ án nhóm 5<br>UC13 · Đăng nhập nội bộ</p></section><section class="loginright"><div class="loginbox"><div class="eyebrow">CỔNG NHÂN VIÊN</div><h1>Đăng nhập</h1><p class="muted" style="margin-bottom:24px">Sử dụng tài khoản được cấp để bắt đầu phiên làm việc.</p><div id="loginerror"></div>${storageWarning?notice(storageWarning,'warn'):''}<form onsubmit="event.preventDefault();login()">${field('username','Tên đăng nhập','','text','autocomplete="username" required')}${field('password','Mật khẩu','','password','autocomplete="current-password" required')}<button class="btn primary" style="width:100%" type="submit">Đăng nhập →</button></form><div class="demo"><h3>Tài khoản minh họa</h3><p class="muted" style="font-size:12px;margin:6px 0 10px">Mật khẩu mặc định: <strong>123456</strong>. Chọn vai trò để điền nhanh.</p><div class="grid2" style="gap:7px">${Object.entries(roleNames).map(([r,n])=>btn(n,act('fillDemo',({sales:'banhang',warehouse:'kho',service:'dichvu',manager:'quanly'})[r]),'small')).join('')}</div></div><p class="footertext">Bản mô phỏng offline · Không dùng thông tin hoặc mật khẩu thực.</p></div></section></div>`}
-function render(){let u=current();if(!u){page='13';$('app').innerHTML=loginView();return}if(!allowed(page))page='home';const codes=rights[u.role];$('app').innerHTML=`<div class="shell"><aside class="sidebar">${brand()}<div class="navlabel">KHÔNG GIAN LÀM VIỆC</div><button class="navbtn ${page==='home'?'active':''}" onclick="go('home')"><span class="uc">⌂</span> Tổng quan</button><div class="navlabel">CHỨC NĂNG NGHIỆP VỤ</div>${codes.map(c=>`<button class="navbtn ${page===c?'active':''}" onclick="go('${c}')"><span class="uc">UC${c}</span>${esc(names[c])}</button>`).join('')}<div class="navfoot">SUNHOUSE · Nhóm 5<br>Quản lý nội bộ / Bản mô phỏng<br>Phân quyền: ${esc(roleNames[u.role])}</div></aside><main class="workspace"><header class="topbar"><div class="crumb">SUNHOUSE / ${page==='home'?'Tổng quan':esc(names[page])}</div><div class="profile"><span class="avatar">${esc(u.name.split(' ').slice(-1)[0][0])}</span><div><strong>${esc(u.name)}</strong><br><small>${esc(roleNames[u.role])}</small></div>${btn('Đăng xuất','logout()','small')}</div></header><div class="content">${page==='home'?home():`<div class="pagehead"><div><div class="eyebrow">NGHIỆP VỤ / UC${page}</div><h1>${esc(names[page])}</h1><p class="subtitle">${esc(desc[page])}</p></div><span class="tag">${esc(roleNames[u.role])}</span></div>${views[page]()}`}<div class="footertext">SUNHOUSE · Hệ thống quản lý nội bộ · Dữ liệu minh họa được lưu cục bộ</div></div></main></div>`}
-function home(){const u=current();let cards= u.role==='sales'?[['Danh mục',state.products.length,'Sản phẩm'],['Hóa đơn nháp',state.invoices.filter(x=>x.by===u.id&&x.status==='Nháp').length,'Chưa hoàn tất'],['Khách hàng',state.customers.length,'Hồ sơ']]:u.role==='warehouse'?[['Phiếu chờ giao',state.exports.filter(x=>x.status==='Chờ giao').length,'Cần bàn giao'],['Phiếu nhập chờ',state.receipts.filter(x=>x.status!=='Đã xác nhận').length,'Cần đối chiếu'],['Đợt kiểm kê mở',state.counts.filter(x=>!['Hoàn tất','Đã áp dụng','Từ chối'].includes(x.status)).length,'Phạm vi khóa']]:u.role==='service'?[['Phiếu đang xử lý',state.warranties.filter(x=>x.status!=='Đã trả').length,'Cần theo dõi'],['Đã trả',state.warranties.filter(x=>x.status==='Đã trả').length,'Hoàn tất'],['Đang xác minh',state.warranties.filter(x=>x.status==='Đang xác minh').length,'Cần bổ sung']]:[['Doanh thu hoàn tất',money(state.invoices.filter(i=>i.status==='Hoàn tất').reduce((a,i)=>a+i.total,0)),'Tất cả dữ liệu mẫu'],['Tài khoản hoạt động',state.users.filter(x=>x.active).length,'Nội bộ'],['Chờ duyệt kiểm kê',state.counts.filter(x=>x.status==='Chờ duyệt').length,'Cần phê duyệt']];return `<div class="hero"><div class="eyebrow">BẢNG ĐIỀU KHIỂN</div><h1>Xin chào, ${esc(u.name)}</h1><p class="muted">Bạn đang làm việc với vai trò ${esc(roleNames[u.role].toLowerCase())}. Chọn chức năng để bắt đầu.</p></div><div class="grid3" style="margin-bottom:24px">${cards.map(x=>metric(...x)).join('')}</div><div class="cardhead"><h2>Chức năng của bạn</h2><small>${rights[u.role].length} chức năng được cấp quyền</small></div><div class="grid3">${rights[u.role].map(c=>`<button class="tile" onclick="go('${c}')"><span class="tilecode">UC${c}</span><strong>${esc(names[c])}</strong><p>${esc(desc[c])}</p><span style="color:var(--red);margin-top:auto;font-size:12px">Mở chức năng →</span></button>`).join('')}</div>${card('Phạm vi hệ thống',notice('Khách hàng, đơn vị cấp hàng và đơn vị bảo hành trao đổi qua nhân viên; không truy cập trực tiếp vào phần mềm.'))}`}
-function filterInput(id,ph,value='',action=''){return `<input class="inline" id="${id}" placeholder="${esc(ph)}" value="${esc(value)}" ${action?`onkeydown="if(event.key==='Enter'){${esc(action)}}"`:''}>`}
-// UC01: catalog search, details, comparison
-function searchProducts(){ui.q=val('q');ui.group=val('group');render()}function catalog(){let list=state.products.filter(p=>[p.id,p.name,p.group].some(x=>match(x,ui.q||''))&&(!ui.group||p.group===ui.group));return card('Danh mục sản phẩm',`<div class="toolbar">${filterInput('q','Nhập mã, tên hoặc nhóm sản phẩm',ui.q,'searchProducts()')}${select('group','Nhóm sản phẩm',[['','Tất cả nhóm'],...new Set(state.products.map(p=>p.group))],ui.group)}${btn('Tra cứu','searchProducts()','primary')}${btn('So sánh đã chọn','compareProducts()')}</div>${table(['Chọn','Mã SP','Tên sản phẩm','Nhóm','Giá bán','Trạng thái','Thao tác'],list.map(p=>[`<input type="checkbox" class="compare" value="${esc(p.id)}" aria-label="Chọn ${esc(p.id)}">`,esc(p.id),`<strong>${esc(p.name)}</strong>`,esc(p.group),money(p.price),status(p.active?'Đang bán':'Ngừng bán'),btn('Chi tiết',act('productDetail',p.id),'small')]))}<p class="footertext">${list.length} kết quả · Thông số chưa được cung cấp sẽ hiển thị “Chưa có”.</p>`)}function productDetail(pid){guard('01');let p=prod(state,pid);modal('Chi tiết sản phẩm',`<h2>${esc(p.name)}</h2><div class="line"><span>Mã sản phẩm</span><strong>${esc(p.id)}</strong></div><div class="line"><span>Nhóm</span>${esc(p.group)}</div><div class="line"><span>Thông số</span>${esc(p.spec||'Chưa có')}</div><div class="line"><span>Giá bán</span><strong>${money(p.price)}</strong></div><div class="line"><span>Trạng thái</span>${status(p.active?'Đang bán':'Ngừng bán')}</div><div class="actions" style="margin-top:15px">${btn('Kiểm tra tồn kho',act('fromProduct',pid),'primary')}</div>`)}function fromProduct(pid){go('03');ui.pid=pid;render()}function compareProducts(){guard('01');let ids=[...document.querySelectorAll('.compare:checked')].map(x=>x.value);if(ids.length<2){toast('Chọn ít nhất 2 sản phẩm để so sánh.','bad');return}let ps=ids.map(p=>prod(state,p));modal('So sánh sản phẩm',table(['Thuộc tính',...ps.map(p=>p.id)],['name','group','spec','price','active'].map((k,i)=>[ ['Tên sản phẩm','Nhóm','Thông số','Giá bán','Trạng thái'][i],...ps.map(p=>k==='price'?money(p[k]):k==='active'?status(p[k]?'Đang bán':'Ngừng bán'):esc(p[k]||'Chưa có'))])))}
-// UC03: read-only stock check
-function stockView(){return `<div class="split">${card('Yêu cầu kiểm tra',`${select('stockpid','Sản phẩm',productOpts(),ui.pid)}${field('stockqty','Số lượng cần kiểm tra',ui.qty||1,'number','min="1" step="1"')}${btn('Kiểm tra tồn khả dụng','checkStock()','primary')}<div id="stockresult" style="margin-top:15px">${ui.result?notice(ui.result.reason,ui.result.ok?'ok':'bad'):''}</div>`)}${card('Tồn kho hiện tại',table(['Mã','Tồn','Trạng thái'],state.products.map(p=>[esc(p.id),esc(p.stock),status(locked(state,p)?'Khóa kiểm kê':p.active?'Đang bán':'Ngừng bán')])) )}</div>${notice('Kiểm tra tồn chỉ đọc dữ liệu. Hóa đơn hoàn tất mới giảm tồn; phiếu xuất giao hàng không giảm thêm.')}`}
-function checkStock(){guard('03');ui.pid=val('stockpid');ui.qty=num('stockqty');let r=stockCheck(state,ui.pid,ui.qty),p=prod(state,ui.pid);ui.result={...r,reason:r.reason+(p?' Tồn sổ: '+p.stock+' sản phẩm.':'')};render()}
-// UC02: drafts, aggregate stock validation, payment, atomic finalize
-function draft(){return state.invoices.find(x=>x.id===ui.invoice&&x.by===userId&&x.status==='Nháp')}function newInvoice(){let r=transact('02',s=>{let i={id:id(s,'HD'),status:'Nháp',by:userId,created:now(),lines:[],customer:'',paid:0,method:'Tiền mặt'};s.invoices.unshift(i);audit(s,'Tạo nháp '+i.id);return i.id});if(r.ok){ui.invoice=r.result;render()}}function openDraft(i){guard('02');ui.invoice=i;render()}function total(i){return i.lines.reduce((a,l)=>a+l.qty*l.price,0)}function invoiceView(){let i=draft();let list=state.invoices.filter(x=>x.by===userId&&x.status==='Nháp');if(!i)return card('Hóa đơn nháp',`${notice('Tạo hóa đơn mới hoặc tiếp tục nháp. Chưa hoàn tất không làm thay đổi tồn kho.')}${table(['Mã hóa đơn','Thời điểm','Số mặt hàng','Tạm tính','Trạng thái','Thao tác'],list.map(x=>[esc(x.id),esc(date(x.created)),x.lines.length,money(total(x)),status(x.status),btn('Tiếp tục',act('openDraft',x.id),'small')]))}`,btn('+ Tạo hóa đơn','newInvoice()','primary'))+card('Hóa đơn đã hoàn tất của bạn',table(['Mã','Thời điểm','Tổng tiền','Phiếu xuất'],state.invoices.filter(x=>x.by===userId&&x.status==='Hoàn tất').map(x=>[esc(x.id),esc(date(x.completed)),money(x.total),esc(x.exportId)])));return `<div class="steps"><span class="step done">01 · Tạo nháp</span><span class="step active">02 · Mặt hàng & tồn</span><span class="step">03 · Thanh toán</span><span class="step">04 · Hoàn tất</span></div><div class="split">${card('Hóa đơn '+i.id,`<div class="row"><div class="grow">${select('invpid','Sản phẩm',productOpts())}</div><div style="width:105px">${field('invqty','Số lượng',1,'number','min="1" step="1"')}</div><div style="margin-bottom:13px">${btn('+ Thêm','addLine()','primary')}</div></div>${table(['Mã / Sản phẩm','SL','Đơn giá','Thành tiền',''],i.lines.map(l=>[`${esc(l.id)}<br><strong>${esc(l.name)}</strong>`,l.qty,money(l.price),money(l.qty*l.price),btn('Bỏ',act('removeLine',l.id),'small danger')]))}<div style="margin-top:14px">${btn('Kiểm tra tồn (UC03)','validateDraft()')}${btn('Lưu nháp & quay lại','leaveDraft()','small')}</div><div id="invresult" style="margin-top:12px"></div>`)}${card('Thông tin thanh toán',`${select('invcust','Đối chiếu khách hàng',customerOpts(),i.customer,'onchange="saveInvFields()"')}${check('custverified','Đã đối chiếu khách hàng (nếu có)',i.customerVerified)}${select('invmethod','Phương thức',['Tiền mặt','Chuyển khoản','Thẻ'],i.method,'onchange="saveInvFields()"')}${field('invpaid','Số tiền đã nhận',i.paid,'number','min="0" step="1" onchange="saveInvFields()"')}<div class="line"><span>Tổng thanh toán</span><strong class="total">${money(total(i))}</strong></div>${btn('Nhận đủ tiền','fillPaid()','small')}<div style="margin-top:15px">${btn('Xem lại & xác nhận','reviewInvoice()','primary',!i.lines.length)}</div><p class="footertext">Nếu thiếu tiền hoặc thiếu tồn, giữ hóa đơn nháp. Chứng từ và tồn chỉ cập nhật khi hoàn tất.</p>`)}</div>`}
-function saveInvFields(){let i=draft();if(!i)return false;const c=val('invcust'),p=num('invpaid'),m=val('invmethod'),v=checked('custverified');if(!integer(p)){toast('Số tiền không hợp lệ.','bad');return false}return transact('02',s=>{let d=s.invoices.find(x=>x.id===i.id);d.customer=c;d.paid=p;d.method=m;d.customerVerified=v}).ok}function fillPaid(){let i=draft();if(i){$('invpaid').value=total(i);saveInvFields()}}function leaveDraft(){if(saveInvFields()){ui.invoice=null;render();toast('Đã lưu nháp.')}}function addLine(){let i=draft(),pid=val('invpid'),q=num('invqty');if(!i)return;if(!saveInvFields())return;let r=transact('02',s=>{let d=s.invoices.find(x=>x.id===i.id),p=prod(s,pid),old=d.lines.find(x=>x.id===pid);assert(integer(q)&&q>0,'Số lượng phải là số nguyên dương.');let ck=stockCheck(s,pid,q+(old?.qty||0));assert(ck.ok,ck.reason);if(old){old.qty+=q;old.price=p.price}else d.lines.push({id:pid,name:p.name,qty:q,price:p.price})});if(r.ok)render()}function removeLine(pid){let i=draft();if(!i||!saveInvFields())return;let r=transact('02',s=>{let d=s.invoices.find(x=>x.id===i.id);d.lines=d.lines.filter(x=>x.id!==pid)});if(r.ok)render()}function validateLines(s,i){assert(i.lines.length,'Hóa đơn chưa có mặt hàng.');for(let l of i.lines){let p=prod(s,l.id),c=stockCheck(s,l.id,l.qty);assert(c.ok,l.id+': '+c.reason);assert(p.price===l.price,'Giá '+l.id+' đã thay đổi. Bỏ và thêm lại để xác nhận giá mới.')}}function validateDraft(){guard('02');try{validateLines(state,draft());$('invresult').innerHTML=notice('UC03: Tất cả mặt hàng đủ tồn, đang bán, không khóa và giá hợp lệ.','ok')}catch(e){$('invresult').innerHTML=notice(e.message,'bad')}}function verifyInvoice(s,i){assert(i&&i.status==='Nháp','Hóa đơn không còn ở trạng thái nháp.');validateLines(s,i);assert(!i.customer||s.customers.some(c=>c.id===i.customer)&&i.customerVerified,'Cần đối chiếu khách hàng.');assert(integer(i.paid)&&i.paid>=total(i),'Chưa thanh toán đủ. Hóa đơn vẫn là nháp.')}
-function reviewInvoice(){if(!saveInvFields())return;let i=draft();try{verifyInvoice(state,i);modal('Xem lại hóa đơn '+i.id,`<div class="steps"><span class="step done">01 · Nháp</span><span class="step done">02 · Kiểm tra tồn</span><span class="step done">03 · Thanh toán đủ</span><span class="step active">04 · Xác nhận</span></div>${table(['Sản phẩm','SL','Đơn giá','Thành tiền'],i.lines.map(l=>[esc(l.name),l.qty,money(l.price),money(l.qty*l.price)]))}<div class="line"><span>Khách hàng</span>${esc(state.customers.find(c=>c.id===i.customer)?.name||'Khách lẻ')}</div><div class="line"><span>Phương thức</span>${esc(i.method)}</div><div class="line"><span>Đã nhận</span>${money(i.paid)}</div><div class="line"><span>Tiền trả lại</span>${money(i.paid-total(i))}</div><div class="line"><strong>Tổng hóa đơn</strong><strong>${money(total(i))}</strong></div>${notice('Xác nhận sẽ lưu hóa đơn, thanh toán, phiếu xuất chờ giao và giảm tồn đúng một lần.','warn')}${btn('Xác nhận hoàn tất',act('completeInvoice',i.id),'primary')}`)}catch(e){toast(e.message,'bad')}}function completeInvoice(iid){let r=transact('02',s=>{let i=s.invoices.find(x=>x.id===iid&&x.by===userId);verifyInvoice(s,i);for(let l of i.lines)prod(s,l.id).stock-=l.qty;let c=s.customers.find(x=>x.id===i.customer);i.customerName=c?.name||'Khách lẻ';i.customerPhone=c?.phone||'';i.total=total(i);i.status='Hoàn tất';i.completed=now();i.paymentId=id(s,'TT');i.exportId=id(s,'PX');s.payments.unshift({id:i.paymentId,invoice:i.id,amount:i.total,received:i.paid,method:i.method,time:i.completed});s.exports.unshift({id:i.exportId,invoice:i.id,status:'Chờ giao',history:[]});audit(s,'Hoàn tất '+i.id+' / '+i.paymentId+' / '+i.exportId);return clone(i)});if(r.ok){ui.invoice=null;closeModal();render();modal('Hoàn tất giao dịch',`${notice('Đã lưu hóa đơn, phiếu thanh toán và phiếu xuất. Tồn đã giảm đúng một lần.','ok')}<div class="line"><span>Hóa đơn</span><strong>${esc(r.result.id)}</strong></div><div class="line"><span>Thanh toán</span>${esc(r.result.paymentId)}</div><div class="line"><span>Phiếu xuất chờ giao</span>${esc(r.result.exportId)}</div><div class="line"><span>Tổng tiền</span>${money(r.result.total)}</div><p class="footertext">Nhân viên kho tiếp tục UC05 bằng mã phiếu xuất hoặc hóa đơn.</p>${btn('Đóng','closeModal()','primary')}`)}}
-// UC04: receipts with source deduplication, pending quantities
-function receiptView(){let list=state.receipts;return `<div class="split">${card('Ghi nhận lô hàng',`${field('rlot','Mã lô hàng')}${field('rsource','Đơn vị cấp hàng')}${field('rdoc','Số chứng từ nguồn')}${select('rpid','Sản phẩm',productOpts())}<div class="grid2">${field('rexpect','SL theo chứng từ',1,'number','min="1"')}${field('ractual','SL thực nhận',1,'number','min="0"')}</div>${field('rvalid','SL hợp lệ đã xác minh',0,'number','min="0"')}${check('rverify','Đã đối chiếu hàng và chứng từ (BUC08)')}${area('rnote','Căn cứ đối chiếu / lý do chênh lệch')}${btn('Lưu phiếu nhập','receive()','primary')}`)}${card('Nguyên tắc nhập kho',notice('Chỉ tăng tồn phần thực nhận hợp lệ đã đối chiếu. Phần chưa xác minh giữ chờ, không tăng tồn.')+notice('Mã hàng chưa tồn tại: yêu cầu quản lý bổ sung danh mục (UC09). Không tạo tự động.')+notice('Không nhập trùng lô/chứng từ/mặt hàng; khi bổ sung căn cứ, cập nhật phiếu hiện có.'))}</div>${card('Danh sách phiếu nhập',table(['Phiếu','Lô / Chứng từ','Sản phẩm','Thực nhận','Đã nhập','Còn chờ','Trạng thái','Thao tác'],list.map(r=>[esc(r.id),esc(r.lot+' / '+r.doc),esc(r.pid),r.actual,r.applied,r.actual-r.applied,status(r.status),btn('Chi tiết',act('receiptDetail',r.id),'small')])) )}`}
-function receive(){let lot=val('rlot'),source=val('rsource'),doc=val('rdoc'),pid=val('rpid'),expected=num('rexpect'),actual=num('ractual'),valid=num('rvalid'),v=checked('rverify'),note=val('rnote');let r=transact('04',s=>{assert(lot&&source&&doc,'Nhập đầy đủ lô, nguồn cấp và chứng từ.');let p=prod(s,pid);assert(p,'Mã hàng chưa tồn tại: chờ bổ sung danh mục.');assert(integer(expected)&&expected>0&&integer(actual)&&integer(valid)&&valid<=actual&&valid<=expected,'Số lượng không hợp lệ.');assert(v||valid===0,'Chưa đối chiếu: số xác minh phải bằng 0.');assert(note,'Nhập căn cứ hoặc lý do.');assert(!s.receipts.some(x=>norm(x.source)===norm(source)&&norm(x.doc)===norm(doc)&&x.pid===pid),'Trùng chứng từ nguồn/mặt hàng. Hãy dùng phiếu đã có.');if(valid>0)assert(!locked(s,p),'Phạm vi đang khóa kiểm kê.');let x={id:id(s,'PN'),lot,source,doc,pid,expected,actual,applied:valid,status:v&&valid===actual&&actual===expected?'Đã xác nhận':'Chờ xác minh',history:[{time:now(),by:userId,note,status:valid?'Nhập '+valid:'Giữ chờ'}]};p.stock+=valid;s.receipts.unshift(x);audit(s,'Lưu '+x.id+'; tăng tồn '+valid);return x.id});if(r.ok){render();toast('Đã lưu '+r.result)}}function receiptDetail(rid){guard('04');let r=state.receipts.find(x=>x.id===rid);if(!r)return;modal('Phiếu nhập '+r.id,`${table(['Nguồn cấp','Chứng từ','SL chứng từ','Thực nhận','Đã nhập'],[[esc(r.source),esc(r.doc),r.expected,r.actual,r.applied]])}${timeline(r.history)}${r.status!=='Đã xác nhận'?`${notice('Bổ sung đối chiếu phần còn chờ; số lượng nhập thêm không được vượt thực nhận hoặc số chứng từ.')}${field('radd','SL xác minh bổ sung',0,'number','min="0"')}${check('raddverify','Đã xác minh chứng từ / chênh lệch còn lại')}${area('raddnote','Căn cứ bổ sung / lý do kết thúc chênh lệch')}${check('rclose','Kết thúc đối chiếu (phần không hợp lệ không nhập)')}${btn('Xác nhận bổ sung',act('receiptUpdate',rid),'primary')}`:''}`)}function receiptUpdate(rid){let q=num('radd'),v=checked('raddverify'),n=val('raddnote'),end=checked('rclose');let r=transact('04',s=>{let x=s.receipts.find(z=>z.id===rid);assert(x&&x.status!=='Đã xác nhận','Phiếu đã xác nhận.');assert(v&&n&&integer(q)&&q<=x.actual-x.applied&&q<=x.expected-x.applied&&(q>0||end),'Cần căn cứ hợp lệ và số lượng phù hợp.');let p=prod(s,x.pid);assert(!q||!locked(s,p),'Phạm vi đang khóa kiểm kê.');p.stock+=q;x.applied+=q;if(end||x.applied===x.actual&&x.actual===x.expected)x.status='Đã xác nhận';x.history.push({time:now(),by:userId,status:'Bổ sung '+q,note:n});audit(s,'Cập nhật '+rid+'; tăng tồn '+q)});if(r.ok){closeModal();render();toast('Đã cập nhật phiếu nhập.')}}
-// UC05: deliveries never change stock
-function deliveryView(){let q=ui.q||'',list=state.exports.filter(x=>match(x.id,q)||match(x.invoice,q));return card('Phiếu xuất từ hóa đơn hoàn tất',`<div class="toolbar">${filterInput('deliveryq','Mã phiếu xuất hoặc hóa đơn',q,'searchDelivery()')}${btn('Tra cứu','searchDelivery()','primary')}</div>${table(['Phiếu xuất','Hóa đơn','Sản phẩm','Trạng thái','Thao tác'],list.map(x=>[esc(x.id),esc(x.invoice),esc(state.invoices.find(i=>i.id===x.invoice).lines.map(l=>l.id+' × '+l.qty).join(', ')),status(x.status),btn('Mở phiếu',act('deliveryDetail',x.id),'small')]))}${notice('Xác nhận giao hàng không thay đổi số lượng tồn kho. Tồn đã giảm khi lập hóa đơn hoàn tất.')}`)}function searchDelivery(){ui.q=val('deliveryq');render()}function deliveryDetail(xid){guard('05');let x=state.exports.find(x=>x.id===xid),i=state.invoices.find(i=>i.id===x.invoice);modal('Phiếu xuất '+x.id,`${status(x.status)}<p class="muted" style="margin:10px 0">Hóa đơn ${esc(i.id)} · ${esc(i.customerName)}</p>${table(['Sản phẩm','Số lượng'],i.lines.map(l=>[esc(l.name),l.qty]))}${timeline(x.history)}${x.status==='Chờ giao'?`${select('dresult','Kết quả giao',['Giao đủ','Chưa giao đủ'],'Giao đủ','onchange="deliveryFields()"')}<div id="dfields"></div>${btn('Lưu kết quả',act('confirmDelivery',x.id),'primary')}`:''}`);if(x.status==='Chờ giao')deliveryFields()}function deliveryFields(){let complete=val('dresult')==='Giao đủ';$('dfields').innerHTML=complete?field('drecipient','Người nhận')+field('dtime','Thời điểm giao',localDT(),'datetime-local'):area('dreason','Lý do chưa giao đủ')+field('dnext','Thời điểm hẹn lại','','datetime-local')}function localDT(){let d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,16)}function confirmDelivery(xid){let complete=val('dresult')==='Giao đủ',person=val('drecipient'),time=val('dtime'),reason=val('dreason'),next=val('dnext');let r=transact('05',s=>{let x=s.exports.find(z=>z.id===xid);assert(x&&x.status==='Chờ giao','Phiếu đã giao hoặc không tồn tại.');assert(s.invoices.some(i=>i.id===x.invoice&&i.status==='Hoàn tất'),'Hóa đơn chưa hoàn tất.');if(complete){assert(person&&time&&Number.isFinite(Date.parse(time)),'Nhập người nhận và thời điểm.');x.status='Đã giao';x.history.push({status:x.status,time:new Date(time).toISOString(),by:userId,note:'Người nhận: '+person})}else{assert(reason&&next&&Date.parse(next)>Date.now(),'Nhập lý do và lịch hẹn trong tương lai.');x.history.push({status:'Chờ giao',time:now(),by:userId,note:reason,appointment:new Date(next).toISOString()})}audit(s,'Giao hàng '+xid+' / '+x.status+'; tồn không đổi')});if(r.ok){closeModal();render();toast('Đã ghi nhận kết quả giao hàng.')}}
-// UC06: completed transactions only, date filters and sources
-function reportView(){let kind=ui.kind||'Doanh thu',from=ui.from||today().slice(0,8)+'01',to=ui.to||today();let body=`<div class="row"><div class="grow">${select('reportkind','Loại báo cáo',['Doanh thu','Hàng bán','Tồn hiện tại'],kind,'onchange="reportFields()"')}</div><div id="reportdates" class="row" style="flex:2;${kind==='Tồn hiện tại'?'display:none':''}"><div class="grow">${field('reportfrom','Từ ngày',from,'date')}</div><div class="grow">${field('reportto','Đến ngày',to,'date')}</div></div><div style="margin-bottom:13px">${btn('Tạo báo cáo','runReport()','primary')}</div></div>`;return card('Tham số báo cáo',body)+ (ui.run?reportData(kind,from,to):notice('Chọn loại báo cáo và kỳ cần xem. Báo cáo tồn phản ánh số lượng hiện tại, không phụ thuộc kỳ.'))}function reportFields(){$('reportdates').style.display=val('reportkind')==='Tồn hiện tại'?'none':'flex'}function runReport(){guard('06');let k=val('reportkind'),f=val('reportfrom'),t=val('reportto');if(k!=='Tồn hiện tại'&&(!f||!t||f>t)){toast('Khoảng ngày không hợp lệ.','bad');return}ui={kind:k,from:f,to:t,run:true};render()}function dayOf(s){let d=new Date(s);return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}function reportData(k,f,t){if(k==='Tồn hiện tại')return `<div class="grid3" style="margin-bottom:18px">${metric('Mặt hàng',state.products.length)}${metric('Tổng số lượng tồn',state.products.reduce((a,p)=>a+p.stock,0))}${metric('Hết tồn',state.products.filter(p=>p.stock===0).length)}</div>${card('Nguồn đối chiếu · danh mục và tồn sổ',table(['Mã','Sản phẩm','Nhóm','Tồn hiện tại','Trạng thái'],state.products.map(p=>[esc(p.id),esc(p.name),esc(p.group),p.stock,status(locked(state,p)?'Khóa kiểm kê':p.active?'Đang bán':'Ngừng bán')])) )}`;let inv=state.invoices.filter(i=>i.status==='Hoàn tất'&&dayOf(i.completed)>=f&&dayOf(i.completed)<=t),sum=inv.reduce((a,i)=>a+i.total,0),qty=inv.reduce((a,i)=>a+i.lines.reduce((b,l)=>b+l.qty,0),0);if(!inv.length)return notice('Kỳ báo cáo chưa có giao dịch hoàn tất.','warn');let by={};for(let i of inv)for(let l of i.lines){let x=by[l.id]??={name:l.name,q:0,total:0};x.q+=l.qty;x.total+=l.qty*l.price}let rows=Object.entries(by).sort((a,b)=>b[1].q-a[1].q);let group={};for(let i of inv){let d=dayOf(i.completed);group[d]=(group[d]||0)+i.total}let max=Math.max(...Object.values(group),1);return `<div class="grid3" style="margin-bottom:18px">${metric('Doanh thu',money(sum),'Hóa đơn hoàn tất')}${metric('Giao dịch',inv.length,'Trong kỳ')}${metric('Hàng đã bán',qty,'Số lượng')}</div>${k==='Doanh thu'?card('Doanh thu theo ngày',Object.entries(group).sort().map(([d,v])=>`<div style="margin-bottom:14px"><div class="line"><span>${esc(d)}</span><strong>${money(v)}</strong></div><div class="bar"><span style="width:${v/max*100}%"></span></div></div>`).join('')):card('Sản phẩm đã bán',table(['Mã','Tên','Số lượng','Doanh thu'],rows.map(([id,x])=>[esc(id),esc(x.name),x.q,money(x.total)])))}${card('Nguồn đối chiếu · hóa đơn hoàn tất',table(['Mã hóa đơn','Thời điểm','Tổng tiền','SL'],inv.map(i=>[esc(i.id),esc(date(i.completed)),money(i.total),i.lines.reduce((a,l)=>a+l.qty,0)])))}`}
-// UC07: account management, last active manager protected
-function accountsView(){return card('Tài khoản nội bộ',table(['Tên đăng nhập','Nhân viên','Vai trò','Trạng thái','Thao tác'],state.users.map(u=>[esc(u.id),esc(u.name),esc(roleNames[u.role]),status(u.active?'Hoạt động':'Khóa'),btn('Cập nhật',act('accountEdit',u.id),'small')])),btn('+ Tạo tài khoản',"accountEdit('')",'primary'))+card('Ma trận phân quyền',table(['Vai trò','Chức năng được cấp'],Object.entries(rights).map(([r,c])=>[esc(roleNames[r]),esc(['13',...c].sort().map(x=>'UC'+x).join(', '))])))+card('Nhật ký quản lý tài khoản',table(['Thời điểm','Người thực hiện','Nội dung'],state.audit.filter(a=>a.text.includes('tài khoản')).map(a=>[esc(date(a.time)),esc(a.by),esc(a.text)])))}function accountEdit(uid){guard('07');let u=state.users.find(x=>x.id===uid);modal(u?'Cập nhật tài khoản':'Tạo tài khoản',`${field('aid','Tên đăng nhập',u?.id||'','text',u?'readonly':'')}${field('aname','Họ tên nhân viên',u?.name||'')}${select('arole','Vai trò',Object.entries(roleNames),u?.role||'sales')}${select('astatus','Trạng thái',[['yes','Hoạt động'],['no','Khóa']],u&&!u.active?'no':'yes')}${field('apass',u?'Mật khẩu mới (bỏ trống nếu không đổi)':'Mật khẩu','','password','autocomplete="new-password"')}${notice('Không hiển thị mật khẩu đã lưu. Không được khóa hoặc hạ quyền quản lý hoạt động cuối cùng.')}${btn('Lưu tài khoản',act('accountSave',uid),'primary')}`)}function accountSave(uid){let aid=norm(val('aid')),name=val('aname'),role=val('arole'),active=val('astatus')==='yes',pass=$('apass').value;let r=transact('07',s=>{assert(/^[a-z0-9_.-]{3,32}$/.test(aid)&&name&&roleNames[role],'Tên đăng nhập (3–32 ký tự), họ tên hoặc vai trò không hợp lệ.');assert(!pass||pass.length>=6,'Mật khẩu tối thiểu 6 ký tự.');let u=s.users.find(x=>x.id===uid);if(!u){assert(!s.users.some(x=>norm(x.id)===aid),'Tên đăng nhập bị trùng.');assert(pass.length>=6,'Cần mật khẩu tối thiểu 6 ký tự.');s.users.push({id:aid,name,role,active,pass:hash(pass)})}else{Object.assign(u,{name,role,active});if(pass)u.pass=hash(pass)}assert(s.users.some(x=>x.role==='manager'&&x.active),'Không thể khóa/hạ quyền quản lý hoạt động cuối cùng.');audit(s,(u?'Cập nhật':'Tạo')+' tài khoản '+aid+' / '+roleNames[role]+' / '+(active?'hoạt động':'khóa'))});if(r.ok){closeModal();render();toast('Đã lưu tài khoản.')}}
-// UC08: customer consent, duplicate phone prevention, transaction history
-function customerView(){let q=ui.q||'',list=state.customers.filter(c=>[c.id,c.name,c.phone].some(x=>match(x,q)));return card('Hồ sơ khách hàng',`<div class="toolbar">${filterInput('cq','Mã, tên hoặc số điện thoại',q,'customerSearch()')}${btn('Tra cứu','customerSearch()','primary')}</div>${table(['Mã KH','Họ tên','Số điện thoại','Địa chỉ','Thao tác'],list.map(c=>[esc(c.id),esc(c.name),esc(c.phone),esc(c.address||'—'),`<div class="actions">${btn('Hồ sơ & lịch sử',act('customerDetail',c.id),'small')}${btn('Cập nhật',act('customerEdit',c.id),'small')}</div>`]))}${notice('Khách lẻ không bắt buộc tạo hồ sơ. Không tự động gộp khách có số điện thoại trùng.')}`,btn('+ Thêm khách hàng',"customerEdit('')",'primary'))}function customerSearch(){ui.q=val('cq');render()}function customerDetail(cid){guard('08');let c=state.customers.find(x=>x.id===cid),list=state.invoices.filter(i=>i.customer===cid&&i.status==='Hoàn tất');modal('Hồ sơ '+c.id,`<h2>${esc(c.name)}</h2><div class="line"><span>Số điện thoại</span>${esc(c.phone)}</div><div class="line"><span>Địa chỉ</span>${esc(c.address||'—')}</div><h3 style="margin:18px 0 10px">Lịch sử giao dịch hoàn tất</h3>${table(['Hóa đơn','Thời điểm','Sản phẩm','Tổng tiền'],list.map(i=>[esc(i.id),esc(date(i.completed)),esc(i.lines.map(l=>l.id+' × '+l.qty).join(', ')),money(i.total)]))}`)}function customerEdit(cid){guard('08');let c=state.customers.find(x=>x.id===cid);modal(c?'Cập nhật khách hàng':'Thêm hồ sơ khách hàng',`${field('cname','Họ tên',c?.name||'')}${field('cphone','Số điện thoại',c?.phone||'','tel')}${field('caddr','Địa chỉ (không bắt buộc)',c?.address||'')}${check('cconsent','Khách hàng đồng ý tạo/cập nhật hồ sơ')}${btn('Lưu hồ sơ',act('customerSave',cid),'primary')}`)}function customerSave(cid){let name=val('cname'),phone=val('cphone').replace(/[\s.-]/g,''),address=val('caddr'),v=checked('cconsent');let r=transact('08',s=>{assert(v,'Cần sự đồng ý của khách hàng.');assert(name&&/^\+?\d{9,15}$/.test(phone),'Họ tên hoặc số điện thoại không hợp lệ.');let canonical=p=>p.replace(/^\+84/,'0').replace(/^84(?=\d{9}$)/,'0');assert(!s.customers.some(c=>c.id!==cid&&canonical(c.phone)===canonical(phone)),'Nghi trùng số điện thoại. Hãy xác minh, không tự gộp hồ sơ.');let c=s.customers.find(x=>x.id===cid);if(c)Object.assign(c,{name,phone,address});else{s.customers.push({id:id(s,'KH'),name,phone,address})}audit(s,'Lưu hồ sơ khách hàng '+name)});if(r.ok){closeModal();render();toast('Đã lưu hồ sơ.')}}
-// UC09: catalog only, historical snapshots preserved
-function manageProducts(){let q=ui.q||'',list=state.products.filter(p=>[p.id,p.name,p.group].some(x=>match(x,q)));return card('Danh mục quản lý',`<div class="toolbar">${filterInput('mpq','Mã, tên hoặc nhóm',q,'manageSearch()')}${btn('Tìm kiếm','manageSearch()','primary')}</div>${table(['Mã SP','Tên sản phẩm','Nhóm','Giá hiện hành','Trạng thái','Thao tác'],list.map(p=>[esc(p.id),esc(p.name),esc(p.group),money(p.price),status(p.active?'Đang bán':'Ngừng bán'),btn('Cập nhật',act('editProduct',p.id),'small')]))}${notice('Không sửa tồn trực tiếp và không xóa vật lý. Giá của hóa đơn đã hoàn tất được giữ nguyên.')}`,btn('+ Thêm sản phẩm',"editProduct('')",'primary'))}function manageSearch(){ui.q=val('mpq');render()}function editProduct(pid){guard('09');let p=prod(state,pid);modal(p?'Cập nhật sản phẩm':'Thêm sản phẩm',`${field('pid','Mã sản phẩm',p?.id||'','text',p?'readonly':'')}${field('pname','Tên sản phẩm',p?.name||'')}${field('pgroup','Nhóm sản phẩm',p?.group||'')}${area('pspec','Thông số kỹ thuật',p?.spec||'')}${field('pprice','Giá bán (VNĐ)',p?.price??0,'number','min="0" step="1"')}${select('pstatus','Trạng thái',[['yes','Đang bán'],['no','Ngừng bán']],p&&!p.active?'no':'yes')}${notice(p?'Tồn sổ: '+p.stock+' (chỉ đọc; điều chỉnh qua UC12).':'Sản phẩm mới có tồn 0; nhập kho qua UC04.')}${btn('Lưu sản phẩm',act('saveProduct',pid),'primary')}`)}function saveProduct(pid){let code=val('pid').toUpperCase(),name=val('pname'),group=val('pgroup'),spec=val('pspec'),price=num('pprice'),active=val('pstatus')==='yes';let r=transact('09',s=>{assert(/^[A-Z0-9_-]{2,30}$/.test(code)&&name&&group&&integer(price),'Mã, tên, nhóm hoặc giá không hợp lệ. Giá không được âm.');let p=prod(s,pid);if(p){assert(group===p.group||!locked(s,p)&&!s.counts.some(c=>c.group===group&&['Đang kiểm kê','Chờ duyệt','Đã duyệt','Yêu cầu làm rõ'].includes(c.status)),'Không đổi nhóm từ hoặc vào phạm vi đang kiểm kê.');Object.assign(p,{name,group,spec,price,active})}else{assert(!prod(s,code),'Mã sản phẩm đã tồn tại.');assert(!s.counts.some(c=>c.group===group&&['Đang kiểm kê','Chờ duyệt','Đã duyệt','Yêu cầu làm rõ'].includes(c.status)),'Nhóm sản phẩm đang khóa kiểm kê.');s.products.push({id:code,name,group,spec,price,active,stock:0})}audit(s,'Lưu danh mục '+code)});if(r.ok){closeModal();render();toast('Đã lưu sản phẩm.')}}
-// UC14: restricted invoice lookup and verification record
-function findInvoices(q){return state.invoices.filter(i=>i.status==='Hoàn tất'&&q&&[i.id,i.customerName,i.customerPhone,i.customer,dayOf(i.completed)].some(x=>match(x,q)))}function invoiceLookup(){let list=findInvoices(ui.q||''),service=current().role==='service';return card('Tra cứu chứng từ bán',`<div class="toolbar">${filterInput('iq','Mã hóa đơn, khách, điện thoại hoặc ngày YYYY-MM-DD',ui.q,'lookupSearch()')}${btn('Tra cứu','lookupSearch()','primary')}</div>${service?notice('Nhân viên dịch vụ chỉ xem căn cứ mua và dòng sản phẩm cần cho bảo hành; không xem giá/chi tiết thanh toán.'):notice('Chỉ tra cứu hóa đơn đã hoàn tất. Không sửa dữ liệu giao dịch.')}${ui.q?table(service?['Hóa đơn','Ngày mua','Sản phẩm','Thao tác']:['Hóa đơn','Ngày mua','Khách hàng','Tổng tiền','Thao tác'],list.map(i=>service?[esc(i.id),esc(date(i.completed)),esc(i.lines.map(l=>l.id).join(', ')),btn('Đối chiếu',act('invoiceDetail',i.id),'small')]:[esc(i.id),esc(date(i.completed)),esc(i.customerName),money(i.total),btn('Đối chiếu',act('invoiceDetail',i.id),'small')])):notice('Nhập căn cứ giao dịch để bắt đầu.')}${ui.q&&!list.length?notice('Không tìm thấy. Hướng dẫn người yêu cầu cung cấp căn cứ khác.','warn'):''}`)}function lookupSearch(){ui.q=val('iq');render()}function invoiceDetail(iid){guard('14');let i=state.invoices.find(x=>x.id===iid&&x.status==='Hoàn tất');if(!i)return;let sv=current().role==='service';modal('Đối chiếu hóa đơn '+i.id,`<div class="line"><span>Ngày mua</span>${esc(date(i.completed))}</div><div class="line"><span>Trạng thái</span>${status(i.status)}</div>${sv?'':`<div class="line"><span>Khách hàng</span>${esc(i.customerName)}</div><div class="line"><span>Tổng tiền / Thanh toán</span>${money(i.total)} / ${esc(i.method)}</div>`}${table(sv?['Mã','Sản phẩm','SL']:['Mã','Sản phẩm','SL','Đơn giá'],i.lines.map(l=>sv?[esc(l.id),esc(l.name),l.qty]:[esc(l.id),esc(l.name),l.qty,money(l.price)]))}<h3 style="margin:16px 0 10px">Ghi nhận kết quả đối chiếu</h3>${select('icresult','Kết quả',['Khớp chứng từ','Yêu cầu làm rõ'])}${area('icnote','Căn cứ / nội dung sai lệch')}${btn('Lưu kết quả đối chiếu',act('saveInvoiceCheck',iid),'primary')}${sv?btn('Tiếp nhận bảo hành',act('fromInvoice',iid),'soft'):''}<p class="footertext">Không sửa hóa đơn gốc.</p><h3 style="margin:15px 0 8px">Lịch sử đối chiếu</h3>${table(['Thời điểm','Kết quả','Nhân viên'],state.checks.filter(c=>c.invoice===iid&&(sv?c.by===userId:true)).map(c=>[esc(date(c.time)),esc(c.result),esc(c.by)]))}`)}function saveInvoiceCheck(iid){let result=val('icresult'),note=val('icnote');let r=transact('14',s=>{assert(s.invoices.some(i=>i.id===iid&&i.status==='Hoàn tất')&&note,'Nhập căn cứ đối chiếu.');s.checks.unshift({invoice:iid,result,note,by:userId,time:now()});audit(s,'Đối chiếu '+iid+' / '+result)});if(r.ok){closeModal();toast('Đã lưu kết quả đối chiếu.')}}function fromInvoice(iid){go('10');ui.iid=iid;ui.q=iid;render()}
-// UC10: eligibility, completed invoice + line, no inventory mutation
-function warrantyIntake(){let inv=state.invoices.find(i=>i.id===ui.iid&&i.status==='Hoàn tất'),list=findInvoices(ui.q||'');return `<div class="steps"><span class="step ${inv?'done':'active'}">01 · Căn cứ mua (UC14)</span><span class="step ${inv?'active':''}">02 · Đối chiếu thiết bị</span><span class="step">03 · Lập phiếu</span></div>${card('1. Tra cứu hóa đơn và dòng sản phẩm',`<div class="toolbar">${filterInput('wq','Mã hóa đơn hoặc căn cứ mua',ui.q,'warrantySearch()')}${btn('Tra cứu','warrantySearch()','primary')}</div>${ui.q?table(['Hóa đơn','Ngày mua','Sản phẩm','Thao tác'],list.map(i=>[esc(i.id),esc(date(i.completed)),esc(i.lines.map(l=>l.id+' × '+l.qty).join(', ')),btn(inv?.id===i.id?'Đã chọn':'Chọn hóa đơn',act('chooseWarrantyInvoice',i.id),'small',inv?.id===i.id)])):notice('Tra cứu chứng từ đã hoàn tất để xác minh mua hàng.')}`)}${inv?card('2. Thông tin tiếp nhận · '+inv.id,`<div class="grid2"><div>${select('wline','Dòng sản phẩm',inv.lines.map(l=>[l.id,l.id+' · '+l.name]))}${field('wdevice','Thông tin nhận diện thiết bị (model / dấu hiệu nhận biết)')}${field('wserial','Serial (nếu có)')}${field('wname','Khách liên hệ')}${field('wphone','Số điện thoại','','tel')}</div><div>${area('wfault','Mô tả lỗi')}${area('wcondition','Tình trạng thiết bị khi nhận')}${area('wbasis','Căn cứ mua và điều kiện bảo hành đã đối chiếu')}${field('wappointment','Mốc hẹn đã xác nhận (nếu có)','','datetime-local')}${check('wverified','Đã xác minh chứng từ, điều kiện, khách và thiết bị')}</div></div>${notice('Thiếu căn cứ hoặc nghi trùng thiết bị có phiếu mở: chưa tạo phiếu. Hàng bảo hành không tăng tồn bán.')}${btn('Xác nhận tiếp nhận','createWarranty()','primary')}`):''}`}
-function warrantySearch(){ui.q=val('wq');ui.iid=null;render()}function chooseWarrantyInvoice(iid){guard('10');ui.iid=iid;render()}function createWarranty(){let iid=ui.iid,pid=val('wline'),device=val('wdevice'),serial=val('wserial'),name=val('wname'),phone=val('wphone'),fault=val('wfault'),condition=val('wcondition'),basis=val('wbasis'),v=checked('wverified'),appointment=val('wappointment');let r=transact('10',s=>{let i=s.invoices.find(x=>x.id===iid&&x.status==='Hoàn tất'),l=i?.lines.find(x=>x.id===pid);assert(l&&v&&device&&name&&/^\+?[\d\s.-]{9,18}$/.test(phone)&&fault&&condition&&basis,'Thiếu chứng từ, xác minh hoặc thông tin bắt buộc. Chưa lập phiếu.');assert(!s.warranties.some(w=>w.status!=='Đã trả'&&((serial&&w.serial&&norm(w.serial)===norm(serial))||(!serial||!w.serial)&&w.invoice===iid&&w.pid===pid&&norm(w.device)===norm(device))),'Có phiếu đang mở nghi trùng thiết bị. Xác minh trước khi tiếp nhận.');let w={id:id(s,'BH'),invoice:iid,pid,product:l.name,device,serial,name,phone,fault,condition,basis,status:'Đã tiếp nhận',stage:0,created:now(),appointment:appointment?new Date(appointment).toISOString():'',history:[{status:'Đã tiếp nhận',time:now(),by:userId,note:'Căn cứ: '+basis,appointment:appointment?new Date(appointment).toISOString():''}]};s.warranties.unshift(w);audit(s,'Tiếp nhận '+w.id+' / '+iid+'; tồn không đổi');return w.id});if(r.ok){ui={};render();modal('Tiếp nhận thành công',notice('Đã tạo phiếu '+r.result+' ở trạng thái Đã tiếp nhận. Tồn bán không đổi.','ok')+btn('Cập nhật và trả bảo hành',"go('11')",'primary'))}}
-// UC11: strictly ordered stages, pending verification, immutable returned records
-const stages=['Đã tiếp nhận','Bàn giao','Có kết quả','Đã trả'];function warrantyList(){let q=ui.q||'',list=state.warranties.filter(w=>[w.id,w.invoice,w.device,w.serial,w.name,w.phone].some(x=>match(x,q)));return card('Hồ sơ bảo hành',`<div class="toolbar">${filterInput('wlq','Mã phiếu, hóa đơn, serial hoặc khách',q,'warrantyListSearch()')}${btn('Tìm kiếm','warrantyListSearch()','primary')}</div>${table(['Mã phiếu','Thiết bị','Hóa đơn','Ngày tiếp nhận','Trạng thái','Thao tác'],list.map(w=>[esc(w.id),esc(w.product),esc(w.invoice),esc(date(w.created)),status(w.status),btn('Mở hồ sơ',act('warrantyUpdateDetail',w.id),'small')]))}${notice('Trình tự bắt buộc: Đã tiếp nhận → Bàn giao → Có kết quả → Đã trả. Không bỏ qua bước.')}`)}function warrantyListSearch(){ui.q=val('wlq');render()}function warrantySummary(w){return `<div class="steps">${stages.map((s,i)=>`<span class="step ${i<w.stage?'done':i===w.stage?'active':''}">${i+1} · ${s}</span>`).join('')}</div><div class="line"><span>Trạng thái</span>${status(w.status)}</div><div class="line"><span>Thiết bị</span>${esc(w.product+' / '+w.device)}</div><div class="line"><span>Serial</span>${esc(w.serial||'Chưa có')}</div><div class="line"><span>Hóa đơn</span>${esc(w.invoice)}</div><div class="line"><span>Mốc hẹn</span>${esc(date(w.appointment))}</div><h3 style="margin:16px 0 10px">Lịch sử trạng thái</h3>${timeline(w.history)}`}
-function warrantyUpdateDetail(wid){guard('11');let w=state.warranties.find(x=>x.id===wid);if(!w)return;modal('Hồ sơ '+w.id,warrantySummary(w)+`<div class="line"><span>Khách liên hệ</span>${esc(w.name+' / '+w.phone)}</div><div class="line"><span>Lỗi / Tình trạng nhận</span>${esc(w.fault+' / '+w.condition)}</div>${w.stage<3?`<h3 style="margin:18px 0 12px">Cập nhật bước tiếp theo</h3>${field('wstep','Bước tiếp theo',stages[w.stage+1],'text','readonly')}${field('wby','Người thực hiện / bên nhận bàn giao',current().name)}${field('wtime','Thời điểm',localDT(),'datetime-local')}${area('wevidence','Căn cứ xác minh (BUC15)')}${area('wresult','Kết quả / nội dung bàn giao')}${field('wnewappoint','Mốc hẹn xác nhận (nếu có)','','datetime-local')}${check('wok','Đã xác minh hồ sơ, chứng từ và thiết bị')}${w.stage===2?field('wrecipient','Người nhận hàng bảo hành')+check('wrecipientok','Đã xác minh đúng người nhận'):''}${btn('Lưu bước tiếp theo',act('updateWarranty',wid),'primary')}${btn('Giữ đang xác minh',act('pendingWarranty',wid),'soft')}`:notice('Phiếu đã trả. Không được cập nhật tiếp.','ok')}`)}function pendingWarranty(wid){let note=val('wevidence')||val('wresult');let r=transact('11',s=>{let w=s.warranties.find(x=>x.id===wid);assert(w&&w.stage<3&&note,'Cần lý do chưa xác minh.');w.status='Đang xác minh';w.history.push({status:w.status,time:now(),by:userId,note,unverified:true});audit(s,'Giữ xác minh '+wid)});if(r.ok){closeModal();render();toast('Đã giữ trạng thái Đang xác minh.')}}function updateWarranty(wid){let by=val('wby'),time=val('wtime'),evidence=val('wevidence'),result=val('wresult'),v=checked('wok'),recipient=val('wrecipient'),rv=checked('wrecipientok'),appointment=val('wnewappoint'),target=val('wstep');let r=transact('11',s=>{let w=s.warranties.find(x=>x.id===wid);assert(w&&w.stage<3&&target===stages[w.stage+1],'Không được nhảy bước hoặc cập nhật phiếu đã trả.');assert(v&&by&&time&&Number.isFinite(Date.parse(time))&&evidence&&result,'Chưa đủ căn cứ xác minh, người thực hiện, thời điểm hoặc kết quả.');assert(Date.parse(time)>=Math.floor(Date.parse(w.created)/60000)*60000&&Date.parse(time)>=Math.floor(Date.parse(w.history.filter(h=>!h.unverified).at(-1).time)/60000)*60000,'Thời điểm không thể trước bước đã xác nhận.');if(w.stage===2)assert(recipient&&rv,'Chưa xác minh người nhận, chưa được ghi Đã trả.');w.stage++;w.status=stages[w.stage];if(appointment)w.appointment=new Date(appointment).toISOString();if(w.stage===3)w.appointment='';w.history.push({status:w.status,time:new Date(time).toISOString(),by:userId,note:by+' · '+evidence+' · '+result+(recipient?' · Người nhận: '+recipient:''),appointment:appointment?new Date(appointment).toISOString():''});audit(s,'Cập nhật '+wid+' / '+w.status+'; tồn không đổi')});if(r.ok){closeModal();render();toast('Đã cập nhật đúng trình tự.')}}
-// UC15: read-only, verify requestor before revealing history
-function warrantyProgress(){return `<div class="split">${card('Xác minh người yêu cầu',`${field('wpq','Mã phiếu bảo hành / căn cứ liên hệ',ui.q||'')}${field('wpphone','Số điện thoại đối chiếu (theo hồ sơ)',ui.phone||'','tel')}${check('wpverified','Đã xác minh người yêu cầu có quyền nhận thông tin')}${btn('Tra cứu tiến độ','progressSearch()','primary')}${ui.error?`<div style="margin-top:12px">${notice(ui.error,'bad')}</div>`:''}`)}${card('Nguyên tắc cung cấp thông tin',notice('Chỉ cung cấp lịch sử và mốc hẹn đã xác nhận sau khi xác minh đúng người. Không suy đoán tiến độ.')+notice('Chức năng chỉ đọc; không thay đổi trạng thái phiếu.'))}</div>${ui.ids?.length?ui.ids.map(wid=>{let w=state.warranties.find(x=>x.id===wid);return card('Tiến độ '+w.id,warrantySummary({...w,history:w.history.filter(h=>!h.unverified)})+(w.status==='Đang xác minh'?notice('Hồ sơ đang xác minh. Liên hệ đối chiếu để biết kết quả đã xác nhận.','warn'):'')+(w.stage<3&&(!w.appointment||Date.parse(w.appointment)<Date.now())?notice('Mốc hẹn chưa xác nhận hoặc đã quá hẹn. Liên hệ đối chiếu, không suy đoán.','warn'):''))}).join(''):''}`}
-function progressSearch(){guard('15');let q=val('wpq'),phone=val('wpphone'),v=checked('wpverified');ui={q,phone};if(!q||!phone||!v){ui.error='Chưa xác minh được người yêu cầu. Từ chối cung cấp chi tiết.';render();return}let canonical=p=>p.replace(/[\s.-]/g,'').replace(/^\+84/,'0').replace(/^84(?=\d{9}$)/,'0');let found=state.warranties.filter(w=>[w.id,w.invoice,w.phone,w.serial].some(x=>norm(x)===norm(q))&&canonical(w.phone)===canonical(phone));if(!found.length)ui.error='Không tìm thấy phiếu phù hợp hoặc thông tin đối chiếu không khớp.';else ui.ids=found.map(w=>w.id);render()}
-// UC12: group lock, physical count, independent approval, apply once
-function countView(){let wh=current().role==='warehouse';return `${notice('Phạm vi kiểm kê được khóa biến động từ khi mở đợt. Người duyệt phải khác người lập. Chỉ kho áp dụng biên bản đã duyệt.')}${card('Biên bản kiểm kê',table(['Mã','Phạm vi nhóm','Người lập','Chênh lệch','Trạng thái','Người duyệt','Thao tác'],state.counts.map(c=>[esc(c.id),esc(c.group),esc(c.by),c.items.some(i=>i.actual===null)?'Chưa kiểm đếm':esc(c.items.reduce((a,i)=>a+Math.abs(i.actual-i.book),0)+' đơn vị (tuyệt đối)'),status(c.status),esc(c.approver||'—'),btn('Mở biên bản',act('countDetail',c.id),'small')])),wh?btn('+ Mở đợt kiểm kê','countStart()','primary'):'')}${card('Phân công và trình tự',`<div class="steps"><span class="step active">1 · Kho khóa & kiểm đếm</span><span class="step">2 · Đối chiếu tồn sổ</span><span class="step">3 · Quản lý duyệt</span><span class="step">4 · Kho áp dụng</span></div><p class="muted">Không chênh lệch: hoàn tất không sửa tồn. Yêu cầu làm rõ: giữ khóa và kiểm đếm lại. Từ chối: không điều chỉnh.</p>`)}`}
-function countStart(){guard('12');if(current().role!=='warehouse'){toast('Chỉ nhân viên kho được mở đợt.','bad');return}modal('Mở đợt kiểm kê',`${select('kgroup','Nhóm sản phẩm',[['','— Chọn phạm vi —'],...new Set(state.products.map(p=>p.group))])}${area('kbasis','Căn cứ phân công / ghi chú')}${notice('Xác nhận mở sẽ khóa biến động tồn của toàn bộ nhóm đã chọn.','warn')}${btn('Mở đợt & khóa phạm vi','createCount()','primary')}`)}function createCount(){let group=val('kgroup'),basis=val('kbasis');let r=transact('12',s=>{assert(current().role==='warehouse','Chỉ nhân viên kho được mở đợt.');let ps=s.products.filter(p=>p.group===group);assert(ps.length&&basis,'Chọn nhóm và nhập căn cứ phân công.');assert(ps.every(p=>!locked(s,p)),'Phạm vi đã có đợt kiểm kê mở.');let c={id:id(s,'KK'),group,basis,by:userId,status:'Đang kiểm kê',created:now(),items:ps.map(p=>({id:p.id,name:p.name,book:p.stock,actual:null,note:''})),history:[{status:'Đang kiểm kê',time:now(),by:userId,note:basis}]};s.counts.unshift(c);audit(s,'Mở kiểm kê '+c.id+' / '+group);return c.id});if(r.ok){closeModal();render();countDetail(r.result)}}function countDetail(cid){guard('12');let c=state.counts.find(x=>x.id===cid);if(!c)return;let wh=current().role==='warehouse',edit=wh&&['Đang kiểm kê','Yêu cầu làm rõ'].includes(c.status);modal('Biên bản '+c.id,`<div class="line"><span>Phạm vi / Người lập</span>${esc(c.group+' / '+c.by)}</div><div class="line"><span>Trạng thái</span>${status(c.status)}</div><div class="line"><span>Căn cứ</span>${esc(c.basis)}</div>${edit?notice('Đối chiếu tồn thực tế với tồn sổ. Ghi lý do cho mọi chênh lệch.') :''}${table(['Sản phẩm','Tồn sổ','Thực tế','Chênh lệch','Lý do'],c.items.map((i,n)=>[esc(i.id+' · '+i.name),i.book,edit?`<input class="inline" style="width:85px" id="ka${n}" type="number" min="0" step="1" value="${esc(i.actual??'')}" oninput="countDiff(${n},${i.book})">`:esc(i.actual??'—'),`<span id="kd${n}">${i.actual===null?'—':i.actual-i.book}</span>`,edit?`<input class="inline" style="min-width:150px" id="kn${n}" value="${esc(i.note)}" placeholder="Lý do">`:esc(i.note||'—')]))}${timeline(c.history)}${edit?btn('Lưu kiểm đếm / gửi duyệt',act('submitCount',cid),'primary'):''}${!wh&&c.status==='Chờ duyệt'?`${area('kreview','Ý kiến phê duyệt / yêu cầu làm rõ')}${btn('Duyệt',`reviewCount(${JSON.stringify(cid)},'Đã duyệt')`,'primary')}${btn('Yêu cầu làm rõ',`reviewCount(${JSON.stringify(cid)},'Yêu cầu làm rõ')`,'soft')}${btn('Từ chối',`reviewCount(${JSON.stringify(cid)},'Từ chối')`,'danger')}`:''}${wh&&c.status==='Đã duyệt'?`${notice('Biên bản đã duyệt. Áp dụng một lần để cập nhật tồn và mở khóa.','warn')}${btn('Áp dụng điều chỉnh',act('applyCount',cid),'primary')}`:''}`)}function countDiff(n,book){let q=num('ka'+n);$('kd'+n).textContent=integer(q)?(q-book):'—'}function submitCount(cid){let c=state.counts.find(x=>x.id===cid);let values=c.items.map((i,n)=>({actual:num('ka'+n),note:val('kn'+n)}));let r=transact('12',s=>{assert(current().role==='warehouse','Chỉ kho được kiểm đếm.');let x=s.counts.find(z=>z.id===cid);assert(x&&['Đang kiểm kê','Yêu cầu làm rõ'].includes(x.status),'Biên bản không thể kiểm đếm lúc này.');assert(x.items.every(i=>prod(s,i.id).stock===i.book),'Tồn sổ đã đổi. Phải kiểm kê lại.');for(let [n,i] of x.items.entries()){let v=values[n];assert(integer(v.actual)&&(v.actual===i.book||v.note),'Số thực tế phải là số nguyên không âm; chênh lệch cần lý do.');Object.assign(i,v)}x.status=x.items.every(i=>i.actual===i.book)?'Hoàn tất':'Chờ duyệt';x.history.push({status:x.status,time:now(),by:userId,note:x.status==='Hoàn tất'?'Không chênh lệch; tồn không đổi.':'Đã đối chiếu và gửi quản lý.'});audit(s,'Kiểm đếm '+cid+' / '+x.status)});if(r.ok){closeModal();render();toast('Đã lưu biên bản kiểm kê.')}}function reviewCount(cid,target){let note=val('kreview');let r=transact('12',s=>{assert(current().role==='manager','Chỉ quản lý được duyệt.');let x=s.counts.find(z=>z.id===cid);assert(x&&x.status==='Chờ duyệt'&&x.by!==userId,'Không đúng trạng thái hoặc người duyệt trùng người lập.');assert(['Đã duyệt','Yêu cầu làm rõ','Từ chối'].includes(target)&&note,'Nhập ý kiến xử lý.');x.status=target;x.approver=target==='Đã duyệt'?userId:'';x.history.push({status:target,time:now(),by:userId,note});audit(s,'Phê duyệt '+cid+' / '+target)});if(r.ok){closeModal();render();toast('Đã ghi nhận ý kiến quản lý.')}}function applyCount(cid){let r=transact('12',s=>{assert(current().role==='warehouse','Chỉ kho được áp dụng.');let x=s.counts.find(z=>z.id===cid);assert(x&&x.status==='Đã duyệt'&&x.approver&&x.approver!==x.by,'Chưa duyệt hoặc đã áp dụng.');if(!x.items.every(i=>prod(s,i.id).stock===i.book)){x.status='Yêu cầu làm rõ';x.approver='';for(let i of x.items){i.book=prod(s,i.id).stock;i.actual=null;i.note=''}x.history.push({status:x.status,time:now(),by:userId,note:'Tồn sổ thay đổi; yêu cầu kiểm kê lại.'});audit(s,'Kiểm kê lại '+cid);return false}for(let i of x.items)prod(s,i.id).stock=i.actual;x.status='Đã áp dụng';x.history.push({status:x.status,time:now(),by:userId,note:'Điều chỉnh đúng một lần, mở khóa phạm vi.'});audit(s,'Áp dụng kiểm kê '+cid);return true});if(r.ok){closeModal();render();toast(r.result?'Đã điều chỉnh tồn và mở khóa.':'Dữ liệu đã đổi, cần kiểm kê lại.',r.result?'ok':'bad')}}
-const views={'01':catalog,'02':invoiceView,'03':stockView,'04':receiptView,'05':deliveryView,'06':reportView,'07':accountsView,'08':customerView,'09':manageProducts,'10':warrantyIntake,'11':warrantyList,'12':countView,'14':invoiceLookup,'15':warrantyProgress};render();
+const $ = id => document.getElementById(id);
+const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = x => Number(x || 0).toLocaleString('vi-VN') + ' ₫';
+const date = x => x ? new Date(x).toLocaleString('vi-VN') : '—';
+const norm = x => String(x ?? '').trim().toLocaleLowerCase('vi');
+const match = (x, q) => norm(x).includes(norm(q));
+const today = () => {
+  const d = new Date();
+  return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+};
+const localDT = () => {
+  const d = new Date();
+  return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+};
+
+const roleNames = {
+  sales: 'Nhân viên bán hàng',
+  warehouse: 'Nhân viên kho',
+  service: 'Nhân viên dịch vụ',
+  manager: 'Quản lý cửa hàng'
+};
+const rights = {
+  sales: ['01', '02', '03', '08', '14'],
+  warehouse: ['03', '04', '05', '12'],
+  service: ['10', '11', '14', '15'],
+  manager: ['06', '07', '09', '12']
+};
+const names = {
+  '01': 'Tra cứu sản phẩm',
+  '02': 'Lập hóa đơn',
+  '03': 'Kiểm tra tồn kho',
+  '04': 'Nhập kho',
+  '05': 'Xác nhận giao hàng',
+  '06': 'Xem báo cáo',
+  '07': 'Quản lý tài khoản và phân quyền',
+  '08': 'Quản lý khách hàng',
+  '09': 'Quản lý sản phẩm',
+  '10': 'Tiếp nhận bảo hành',
+  '11': 'Cập nhật và trả bảo hành',
+  '12': 'Kiểm kê và điều chỉnh tồn',
+  '13': 'Đăng nhập',
+  '14': 'Tra cứu và đối chiếu hóa đơn',
+  '15': 'Tra cứu tiến độ bảo hành'
+};
+const desc = {
+  '01': 'Tìm theo mã, tên, nhóm; xem thông số và so sánh sản phẩm.',
+  '02': 'Tạo hóa đơn nháp, kiểm tra tồn, xác nhận thanh toán và hoàn tất giao dịch.',
+  '03': 'Kiểm tra số lượng khả dụng, trạng thái kinh doanh và khóa kiểm kê.',
+  '04': 'Lập phiếu nhập theo nhà cung cấp và xác nhận nhập kho.',
+  '05': 'Xác nhận bàn giao hàng theo phiếu xuất.',
+  '06': 'Tổng hợp doanh thu, hàng bán và tồn kho hiện tại.',
+  '07': 'Tạo, cập nhật, khóa/mở tài khoản và phân quyền nội bộ.',
+  '08': 'Tra cứu hồ sơ khách hàng, lịch sử mua và cập nhật thông tin.',
+  '09': 'Quản lý danh mục, giá bán và trạng thái kinh doanh.',
+  '10': 'Đối chiếu căn cứ mua hàng và lập phiếu tiếp nhận bảo hành.',
+  '11': 'Cập nhật tiến độ, kết quả và xác nhận trả hàng bảo hành.',
+  '12': 'Khóa phạm vi kiểm kê, kiểm đếm, phê duyệt và điều chỉnh tồn kho.',
+  '13': 'Đăng nhập hệ thống quản lý nội bộ.',
+  '14': 'Tra cứu và đối chiếu chứng từ bán hàng đã hoàn tất.',
+  '15': 'Xác minh người yêu cầu và tra cứu tiến độ xử lý bảo hành.'
+};
+
+let token = sessionStorage.getItem('sunhouse_token') || '';
+let state = null;
+let page = '13';
+let ui = {};
+
+function toast(t, kind = 'ok') {
+  const e = $('toast');
+  e.textContent = t;
+  e.className = 'toast ' + kind;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => e.className = 'toast hidden', 4500);
+}
+function val(k) { return $(k)?.value.trim() ?? ''; }
+function num(k) { const v = val(k); return v === '' ? NaN : Number(v); }
+function checked(k) { return !!$(k)?.checked; }
+function modal(title, body) {
+  $('modalroot').innerHTML = `<div class="modalbg" onclick="if(event.target===this)closeModal()"><section class="modal" role="dialog" aria-modal="true"><div class="cardhead"><h2>${esc(title)}</h2>${btn('Đóng', 'closeModal()', 'small')}</div>${body}</section></div>`;
+}
+function closeModal() { $('modalroot').innerHTML = ''; }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+const btn = (label, action, cls = '', disabled = false) =>
+  `<button type="button" class="btn ${cls}" onclick="${esc(action)}" ${disabled ? 'disabled' : ''}>${esc(label)}</button>`;
+const field = (id, label, value = '', type = 'text', extra = '') =>
+  `<div class="field"><label for="${id}">${esc(label)}</label><input id="${id}" type="${type}" value="${esc(value)}" ${extra}></div>`;
+const area = (id, label, value = '') =>
+  `<div class="field"><label for="${id}">${esc(label)}</label><textarea id="${id}">${esc(value)}</textarea></div>`;
+const select = (id, label, opts, value = '', extra = '') =>
+  `<div class="field"><label for="${id}">${esc(label)}</label><select id="${id}" ${extra}>${opts.map(o => {
+    const [v, l] = Array.isArray(o) ? o : [o, o];
+    return `<option value="${esc(v)}" ${String(v) === String(value) ? 'selected' : ''}>${esc(l)}</option>`;
+  }).join('')}</select></div>`;
+const check = (id, label, value = false) =>
+  `<div class="field check"><input id="${id}" type="checkbox" ${value ? 'checked' : ''}><label for="${id}">${esc(label)}</label></div>`;
+const notice = (t, c = '') => `<div class="notice ${c}">${esc(t)}</div>`;
+const pill = (x, c = '') => `<span class="pill ${c}">${esc(x)}</span>`;
+const status = x => pill(x,
+  ['Hoàn tất', 'Đã giao', 'Đã duyệt', 'Đã trả', 'Đã xác nhận', 'Đã áp dụng', 'Đang bán', 'Hoạt động', 'Có kết quả'].includes(x) ? 'ok' :
+  ['Ngừng bán', 'Khóa', 'Từ chối', 'Hủy'].includes(x) ? 'bad' : 'warn'
+);
+const table = (headers, rows) =>
+  `<div class="tablewrap"><table><thead><tr>${headers.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${rows.length ? rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('') : `<tr><td class="empty" colspan="${headers.length}">Không có dữ liệu phù hợp.</td></tr>`}</tbody></table></div>`;
+const card = (title, body, action = '') =>
+  `<section class="card"><div class="cardhead"><h2>${esc(title)}</h2>${action}</div>${body}</section>`;
+const metric = (label, v, note = '') =>
+  `<div class="metric"><span>${esc(label)}</span><strong>${esc(v)}</strong><small>${esc(note)}</small></div>`;
+const act = (f, x) => `${f}(${JSON.stringify(x)})`;
+const filterInput = (id, ph, value = '', action = '') =>
+  `<input class="inline" id="${id}" placeholder="${esc(ph)}" value="${esc(value)}" ${action ? `onkeydown="if(event.key==='Enter'){${esc(action)}}"` : ''}>`;
+const timeline = events => events && events.length
+  ? `<div class="timeline">${events.map(e => `<div class="event"><strong>${esc(e.status || e.text)}</strong><p>${esc(date(e.time))} · ${esc(e.by || '')}<br>${esc(e.note || '')}${e.appointment ? ' · Hẹn: ' + esc(date(e.appointment)) : ''}</p></div>`).join('')}</div>`
+  : notice('Chưa có lịch sử.');
+
+const productOpts = () => [['', '— Chọn sản phẩm —'], ...(state?.products || []).map(p => [p.id, p.id + ' · ' + p.name])];
+const customerOpts = () => [['', 'Khách lẻ / không tạo hồ sơ'], ...(state?.customers || []).map(c => [c.id, c.id + ' · ' + c.name + ' · ' + c.phone])];
+const supplierOpts = () => [['', '— Chọn nhà cung cấp —'], ...(state?.suppliers || []).map(s => [s.id, s.id + ' · ' + s.name])];
+const unitOpts = () => [['', '— Chọn đơn vị bảo hành —'], ...(state?.warrantyUnits || []).map(d => [d.id, d.id + ' · ' + d.name])];
+
+function current() { return state?.user || null; }
+function allowed(code) { return code === '13' || (!!current() && (code === 'home' || rights[current().role].includes(code))); }
+function prod(pid) { return (state?.products || []).find(x => x.id === pid); }
+
+async function api(method, path, body = null) {
+  const headers = { 'Content-Type': 'application/json' };
+  if (token) headers['X-Session-Token'] = token;
+  const res = await fetch(path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+  let data = null;
+  try { data = await res.json(); } catch {}
+  if (!res.ok) {
+    if (res.status === 401 && path !== '/api/login') {
+      token = ''; sessionStorage.removeItem('sunhouse_token'); state = null; page = '13'; render();
+    }
+    throw new Error(data?.detail || `Lỗi máy chủ (${res.status})`);
+  }
+  return data;
+}
+
+async function refresh() {
+  state = await api('GET', '/api/bootstrap');
+}
+
+function go(code) {
+  if (!allowed(code)) { toast('Không có quyền truy cập.', 'bad'); return; }
+  closeModal(); page = code; ui = {}; render(); window.scrollTo(0, 0);
+}
+
+async function login() {
+  try {
+    const res = await api('POST', '/api/login', { username: val('username'), password: $('password').value });
+    token = res.token;
+    sessionStorage.setItem('sunhouse_token', token);
+    await refresh();
+    page = 'home'; ui = {}; render();
+  } catch (e) {
+    $('loginerror').innerHTML = notice(e.message, 'bad');
+  }
+}
+
+async function logout() {
+  try { if (token) await api('POST', '/api/logout'); } catch {}
+  token = ''; sessionStorage.removeItem('sunhouse_token'); state = null; page = '13'; ui = {};
+  closeModal(); render();
+}
+
+function brand() { return `<div class="brand"><span class="brandmark">S</span><div>SUNHOUSE<small>QUẢN LÝ NỘI BỘ</small></div></div>`; }
+
+function loginView() {
+  return `<div class="login"><section class="loginleft">${brand()}<div><div class="eyebrow" style="color:#ffadb2">HỆ THỐNG QUẢN LÝ CỬA HÀNG</div><h1>Vận hành hiệu quả.<br>Quản lý tập trung.</h1><p>Quản lý bán hàng, kho hàng, bảo hành và danh mục trên cùng một hệ thống nội bộ.</p><div style="margin-top:28px;display:flex;gap:8px;flex-wrap:wrap">${['Bán hàng', 'Kho hàng', 'Dịch vụ', 'Quản lý'].map(s => `<span style="padding:8px 12px;border:1px solid #ffffff35;border-radius:6px;font-size:12px">${s}</span>`).join('')}</div></div><p style="font-size:12px">SUNHOUSE · Hệ thống quản lý cửa hàng</p></section><section class="loginright"><div class="loginbox"><div class="eyebrow">CỔNG NHÂN VIÊN</div><h1>Đăng nhập</h1><div id="loginerror" style="margin-top:16px"></div><form onsubmit="event.preventDefault();login()" style="margin-top:18px">${field('username', 'Tên đăng nhập', '', 'text', 'autocomplete="username" required')}${field('password', 'Mật khẩu', '', 'password', 'autocomplete="current-password" required')}<button class="btn primary" style="width:100%" type="submit">Đăng nhập →</button></form></div></section></div>`;
+}
+
+function render() {
+  const u = current();
+  if (!u) { page = '13'; $('app').innerHTML = loginView(); return; }
+  if (!allowed(page)) page = 'home';
+  const codes = rights[u.role];
+  $('app').innerHTML = `<div class="shell"><aside class="sidebar">${brand()}<div class="navlabel">KHÔNG GIAN LÀM VIỆC</div><button class="navbtn ${page === 'home' ? 'active' : ''}" onclick="go('home')">Tổng quan</button><div class="navlabel">CHỨC NĂNG</div>${codes.map(c => `<button class="navbtn ${page === c ? 'active' : ''}" onclick="go('${c}')">${esc(names[c])}</button>`).join('')}<div class="navfoot">SUNHOUSE<br>Vai trò: ${esc(roleNames[u.role])}</div></aside><main class="workspace"><header class="topbar"><div class="crumb">SUNHOUSE / ${page === 'home' ? 'Tổng quan' : esc(names[page])}</div><div class="profile"><span class="avatar">${esc(u.name.split(' ').slice(-1)[0][0])}</span><div><strong>${esc(u.name)}</strong><br><small>${esc(roleNames[u.role])}</small></div>${btn('Đăng xuất', 'logout()', 'small')}</div></header><div class="content">${page === 'home' ? home() : `<div class="pagehead"><div><h1>${esc(names[page])}</h1><p class="subtitle">${esc(desc[page])}</p></div><span class="tag">${esc(roleNames[u.role])}</span></div>${views[page]()}`}<div class="footertext">SUNHOUSE · Hệ thống quản lý nội bộ</div></div></main></div>`;
+}
+
+function home() {
+  const u = current();
+  const cards = u.role === 'sales'
+    ? [['Danh mục', state.products.length, 'Sản phẩm'], ['Hóa đơn nháp', state.invoices.filter(x => x.by === u.id && x.status === 'Nháp').length, 'Chưa hoàn tất'], ['Khách hàng', state.customers.length, 'Hồ sơ']]
+    : u.role === 'warehouse'
+    ? [['Phiếu chờ giao', state.exports.filter(x => x.status === 'Chờ giao').length, 'Cần bàn giao'], ['Phiếu nhập chờ', state.receipts.filter(x => x.status === 'Chờ xác nhận').length, 'Chưa tăng tồn'], ['Đợt kiểm kê mở', state.counts.filter(x => ['Đang kiểm kê', 'Chờ duyệt', 'Đã duyệt'].includes(x.status)).length, 'Phạm vi khóa']]
+    : u.role === 'service'
+    ? [['Phiếu đang xử lý', state.warranties.filter(x => x.status !== 'Đã trả').length, 'Cần theo dõi'], ['Đã trả', state.warranties.filter(x => x.status === 'Đã trả').length, 'Hoàn tất'], ['Đang xác minh', state.warranties.filter(x => x.status === 'Đang xác minh').length, 'Chờ xác minh']]
+    : [['Doanh thu hoàn tất', money(state.invoices.filter(i => i.status === 'Hoàn tất').reduce((a, i) => a + i.total, 0)), 'Hóa đơn hoàn tất'], ['Tài khoản hoạt động', state.users.filter(x => x.active).length, 'Nội bộ'], ['Chờ duyệt kiểm kê', state.counts.filter(x => x.status === 'Chờ duyệt').length, 'Cần phê duyệt']];
+  return `<div class="hero"><div class="eyebrow">BẢNG ĐIỀU KHIỂN</div><h1>Xin chào, ${esc(u.name)}</h1><p class="muted">Vai trò: ${esc(roleNames[u.role])}.</p></div><div class="grid3" style="margin-bottom:24px">${cards.map(x => metric(...x)).join('')}</div><div class="cardhead"><h2>Chức năng của bạn</h2><small>${rights[u.role].length} chức năng</small></div><div class="grid3">${rights[u.role].map(c => `<button class="tile" onclick="go('${c}')"><strong>${esc(names[c])}</strong><p>${esc(desc[c])}</p><span style="color:var(--red);margin-top:auto;font-size:12px">Mở chức năng →</span></button>`).join('')}</div>`;
+}
+
+// ==================== Tra cứu sản phẩm ====================
+function searchProducts() { ui.q = val('q'); ui.group = val('group'); render(); }
+function catalog() {
+  const list = state.products.filter(p => [p.id, p.name, p.group].some(x => match(x, ui.q || '')) && (!ui.group || p.group === ui.group));
+  return card('Danh mục sản phẩm', `<div class="toolbar">${filterInput('q', 'Nhập mã, tên hoặc nhóm sản phẩm', ui.q, 'searchProducts()')}${select('group', 'Nhóm sản phẩm', [['', 'Tất cả nhóm'], ...new Set(state.products.map(p => p.group))], ui.group)}${btn('Tra cứu', 'searchProducts()', 'primary')}${btn('So sánh đã chọn', 'compareProducts()')}</div>${table(['Chọn', 'Mã SP', 'Tên sản phẩm', 'Nhóm', 'Giá bán', 'Trạng thái', 'Thao tác'], list.map(p => [`<input type="checkbox" class="compare" value="${esc(p.id)}">`, esc(p.id), `<strong>${esc(p.name)}</strong>`, esc(p.group), money(p.price), status(p.active ? 'Đang bán' : 'Ngừng bán'), btn('Chi tiết', act('productDetail', p.id), 'small')]))}<p class="footertext">${list.length} kết quả · Thông số chưa có sẽ hiển thị “Chưa có”.</p>`);
+}
+function productDetail(pid) {
+  const p = prod(pid);
+  modal('Chi tiết sản phẩm', `<h2>${esc(p.name)}</h2><div class="line"><span>Mã sản phẩm</span><strong>${esc(p.id)}</strong></div><div class="line"><span>Nhóm</span>${esc(p.group)}</div><div class="line"><span>Thông số</span>${esc(p.spec || 'Chưa có')}</div><div class="line"><span>Giá bán</span><strong>${money(p.price)}</strong></div><div class="line"><span>Trạng thái</span>${status(p.active ? 'Đang bán' : 'Ngừng bán')}</div><div class="actions" style="margin-top:15px">${btn('Kiểm tra tồn kho', act('fromProduct', pid), 'primary')}</div>`);
+}
+function fromProduct(pid) { go('03'); ui.pid = pid; render(); }
+function compareProducts() {
+  const ids = [...document.querySelectorAll('.compare:checked')].map(x => x.value);
+  if (ids.length < 2) { toast('Chọn ít nhất 2 sản phẩm để so sánh.', 'bad'); return; }
+  const ps = ids.map(prod);
+  modal('So sánh sản phẩm', table(['Thuộc tính', ...ps.map(p => p.id)], ['name', 'group', 'spec', 'price', 'active'].map((k, i) => [
+    ['Tên sản phẩm', 'Nhóm', 'Thông số', 'Giá bán', 'Trạng thái'][i],
+    ...ps.map(p => k === 'price' ? money(p[k]) : k === 'active' ? status(p[k] ? 'Đang bán' : 'Ngừng bán') : esc(p[k] || 'Chưa có'))
+  ])));
+}
+
+// ==================== Kiểm tra tồn kho ====================
+function stockView() {
+  return `<div class="split">${card('Yêu cầu kiểm tra', `${select('stockpid', 'Sản phẩm', productOpts(), ui.pid)}${field('stockqty', 'Số lượng cần kiểm tra', ui.qty || 1, 'number', 'min="1" step="1"')}${btn('Kiểm tra tồn khả dụng', 'checkStock()', 'primary')}<div id="stockresult" style="margin-top:15px">${ui.result ? notice(ui.result.reason, ui.result.ok ? 'ok' : 'bad') : ''}</div>`)}${card('Tồn kho hiện tại', table(['Mã', 'Tồn', 'Trạng thái'], state.products.map(p => [esc(p.id), esc(p.stock), status(p.locked ? 'Khóa kiểm kê' : p.active ? 'Đang bán' : 'Ngừng bán')])))}</div>`;
+}
+async function checkStock() {
+  ui.pid = val('stockpid'); ui.qty = num('stockqty');
+  try {
+    ui.result = await api('POST', '/api/stock/check', { pid: ui.pid, qty: Number.isInteger(ui.qty) ? ui.qty : 0 });
+    await refresh();
+  } catch (e) { ui.result = { ok: false, reason: e.message }; }
+  render();
+}
+
+// ==================== Lập hóa đơn ====================
+function draft() { return state.invoices.find(x => x.id === ui.invoice && x.by === current().id && x.status === 'Nháp'); }
+function invTotal(i) { return i.lines.reduce((a, l) => a + l.qty * l.price, 0); }
+async function newInvoice() {
+  try {
+    const r = await api('POST', '/api/invoices');
+    await refresh(); ui.invoice = r.id; ui.custVerified = false; render();
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function cancelDraft(iid) {
+  try {
+    await api('DELETE', `/api/invoices/${encodeURIComponent(iid)}`);
+    await refresh(); if (ui.invoice === iid) ui.invoice = null; render(); toast('Đã hủy hóa đơn nháp.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+function openDraft(iid) { ui.invoice = iid; ui.custVerified = false; render(); }
+function invoiceView() {
+  const i = draft();
+  const drafts = state.invoices.filter(x => x.by === current().id && x.status === 'Nháp');
+  if (!i) {
+    return card('Hóa đơn nháp', `${notice('Tạo hóa đơn mới hoặc tiếp tục nháp. Hóa đơn nháp chưa làm thay đổi tồn kho.')}${table(['Mã hóa đơn', 'Thời điểm', 'Số mặt hàng', 'Tạm tính', 'Trạng thái', 'Thao tác'], drafts.map(x => [esc(x.id), esc(date(x.created)), x.lines.length, money(invTotal(x)), status(x.status), `<div class="actions">${btn('Tiếp tục', act('openDraft', x.id), 'small')}${btn('Hủy nháp', act('cancelDraft', x.id), 'small danger')}</div>`]))}`, btn('+ Tạo hóa đơn', 'newInvoice()', 'primary'))
+      + card('Hóa đơn đã hoàn tất của bạn', table(['Mã', 'Thời điểm', 'Tổng tiền', 'Phiếu xuất'], state.invoices.filter(x => x.by === current().id && x.status === 'Hoàn tất').map(x => [esc(x.id), esc(date(x.completed)), money(x.total), esc(x.exportId)])));
+  }
+  const tot = invTotal(i);
+  return `<div class="steps"><span class="step done">01 · Tạo nháp</span><span class="step active">02 · Mặt hàng & tồn</span><span class="step">03 · Thanh toán</span><span class="step">04 · Hoàn tất</span></div><div class="split">${card('Hóa đơn ' + i.id, `<div class="row"><div class="grow">${select('invpid', 'Sản phẩm', productOpts())}</div><div style="width:105px">${field('invqty', 'Số lượng', 1, 'number', 'min="1" step="1"')}</div><div style="margin-bottom:13px">${btn('+ Thêm', 'addLine()', 'primary')}</div></div>${table(['Mã / Sản phẩm', 'SL', 'Đơn giá', 'Thành tiền', ''], i.lines.map(l => [`${esc(l.id)}<br><strong>${esc(l.name)}</strong>`, l.qty, money(l.price), money(l.qty * l.price), btn('Bỏ', act('removeLine', l.id), 'small danger')]))}<div style="margin-top:14px">${btn('Lưu nháp & quay lại', 'leaveDraft()', 'small')} ${btn('Hủy nháp', act('cancelDraft', i.id), 'small danger')}</div>`)}${card('Thông tin thanh toán', `${select('invcust', 'Đối chiếu khách hàng', customerOpts(), i.customer, 'onchange="saveInvFields()"')}${check('custverified', 'Đã đối chiếu khách hàng (nếu chọn khách)', !!ui.custVerified)}${select('invmethod', 'Phương thức', ['Tiền mặt', 'Chuyển khoản', 'Thẻ'], i.method || 'Tiền mặt', 'onchange="saveInvFields()"')}${field('invpaid', 'Số tiền đã nhận', i.paid || 0, 'number', 'min="0" step="1" onchange="saveInvFields()"')}<div class="line"><span>Tổng thanh toán</span><strong class="total">${money(tot)}</strong></div>${btn('Nhận đủ tiền', 'fillPaid()', 'small')}<div style="margin-top:15px">${btn('Xem lại & xác nhận', 'reviewInvoice()', 'primary', !i.lines.length)}</div><p class="footertext">Nếu thiếu tiền hoặc thiếu tồn, hóa đơn sẽ giữ trạng thái nháp.</p>`)}</div>`;
+}
+async function saveInvFields() {
+  const i = draft(); if (!i) return false;
+  ui.custVerified = checked('custverified');
+  const paid = num('invpaid');
+  if (Number.isNaN(paid) || paid < 0) { toast('Số tiền không hợp lệ.', 'bad'); return false; }
+  try {
+    await api('PUT', `/api/invoices/${encodeURIComponent(i.id)}`, { customer: val('invcust'), paid, method: val('invmethod'), customerVerified: ui.custVerified });
+    await refresh(); return true;
+  } catch (e) { toast(e.message, 'bad'); return false; }
+}
+async function fillPaid() {
+  const i = draft(); if (!i) return;
+  $('invpaid').value = invTotal(i);
+  await saveInvFields(); render();
+}
+async function leaveDraft() { if (await saveInvFields()) { ui.invoice = null; render(); toast('Đã lưu nháp.'); } }
+async function addLine() {
+  const i = draft(); if (!i) return;
+  const pid = val('invpid'), qty = num('invqty');
+  if (!pid || !Number.isInteger(qty) || qty <= 0) { toast('Chọn sản phẩm và số lượng nguyên dương.', 'bad'); return; }
+  try {
+    await api('POST', `/api/invoices/${encodeURIComponent(i.id)}/lines`, { pid, qty });
+    await refresh(); render();
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function removeLine(pid) {
+  const i = draft(); if (!i) return;
+  try {
+    await api('DELETE', `/api/invoices/${encodeURIComponent(i.id)}/lines/${encodeURIComponent(pid)}`);
+    await refresh(); render();
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function reviewInvoice() {
+  if (!await saveInvFields()) return;
+  const i = draft(); const tot = invTotal(i); const paid = num('invpaid');
+  if (!i.lines.length) { toast('Hóa đơn chưa có mặt hàng.', 'bad'); return; }
+  if (i.customer && !ui.custVerified) { toast('Cần tích xác nhận đã đối chiếu khách hàng.', 'bad'); return; }
+  if (paid < tot) { toast('Chưa thanh toán đủ. Hóa đơn giữ trạng thái Nháp.', 'bad'); return; }
+  modal('Xem lại hóa đơn ' + i.id, `${table(['Sản phẩm', 'SL', 'Đơn giá', 'Thành tiền'], i.lines.map(l => [esc(l.name), l.qty, money(l.price), money(l.qty * l.price)]))}<div class="line"><span>Khách hàng</span>${esc(i.customerName)}</div><div class="line"><span>Phương thức</span>${esc(i.method)}</div><div class="line"><span>Đã nhận</span>${money(paid)}</div><div class="line"><span>Tiền thối</span>${money(paid - tot)}</div><div class="line"><strong>Tổng hóa đơn</strong><strong>${money(tot)}</strong></div>${notice('Xác nhận sẽ hoàn tất hóa đơn, tạo phiếu xuất chờ giao và giảm tồn đúng một lần.', 'warn')}${btn('Xác nhận hoàn tất', `completeInvoice(${JSON.stringify(i.id)}, ${paid})`, 'primary')}`);
+}
+async function completeInvoice(iid, paid) {
+  try {
+    const i = draft();
+    const r = await api('POST', `/api/invoices/${encodeURIComponent(iid)}/complete`, {
+      customer: i.customer, paid, method: i.method, customerVerified: !!ui.custVerified
+    });
+    await refresh(); ui.invoice = null; closeModal(); render();
+    modal('Hoàn tất giao dịch', `${notice('Đã lưu hóa đơn, thanh toán, phiếu xuất và giảm tồn đúng một lần.', 'ok')}<div class="line"><span>Hóa đơn</span><strong>${esc(r.maHD)}</strong></div><div class="line"><span>Phiếu xuất chờ giao</span><strong>${esc(r.maPX)}</strong></div><div class="line"><span>Tổng tiền</span>${money(r.total)}</div>${btn('Đóng', 'closeModal()', 'primary')}`);
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Nhập kho ====================
+function receiptView() {
+  const nccList = `<datalist id="ncc-list">${state.suppliers.map(s => `<option value="${esc(s.name)}">`).join('')}</datalist>`;
+  return `<div class="split">${card('Tạo phiếu nhập kho', `${field('rncc', 'Nhà cung cấp', '', 'text', 'list="ncc-list" placeholder="Nhập tên nhà cung cấp"')}${nccList}${field('rdoc', 'Số chứng từ nguồn')}${select('rpid', 'Sản phẩm', productOpts())}<div class="grid2">${field('rqty', 'Số lượng thực nhận hợp lệ', 1, 'number', 'min="1" step="1"')}${field('rprice', 'Đơn giá nhập (VNĐ)', 500000, 'number', 'min="0" step="1"')}</div>${check('rconfirm', 'Xác nhận nhập kho ngay')}${btn('Lưu phiếu nhập', 'createReceipt()', 'primary')}`)}${card('Nguyên tắc nhập kho', notice('Phiếu nhập mới mặc định ở trạng thái Chờ xác nhận và chưa tăng tồn.') + notice('Khi xác nhận nhập kho, tồn kho chỉ tăng đúng một lần và phiếu được khóa.') + notice('Không được nhập trùng chứng từ nguồn cùng nhà cung cấp.'))}</div>${card('Danh sách phiếu nhập', table(['Phiếu', 'Nhà cung cấp', 'Chứng từ', 'Sản phẩm', 'SL', 'Đơn giá', 'Trạng thái', 'Thao tác'], state.receipts.map(r => [esc(r.id), esc(r.source), esc(r.doc), esc(r.pid + ' · ' + r.productName), r.qty, money(r.price), status(r.status), r.status === 'Chờ xác nhận' ? `<div class="actions">${btn('Xác nhận', act('confirmReceipt', r.id), 'small primary')}${btn('Hủy', act('cancelReceipt', r.id), 'small danger')}</div>` : '—'])))}`;
+}
+async function createReceipt() {
+  const supText = val('rncc');
+  if (!supText) { toast('Vui lòng nhập tên nhà cung cấp.', 'bad'); return; }
+  const found = state.suppliers.find(s => s.name.toLowerCase() === supText.toLowerCase() || s.id.toLowerCase() === supText.toLowerCase());
+  let maNCC = found ? found.id : '';
+  const tenNCC = found ? found.name : supText;
+  if (!maNCC) {
+    let n = state.suppliers.length + 1;
+    while (state.suppliers.some(s => s.id === 'NCC' + String(n).padStart(2, '0'))) n++;
+    maNCC = 'NCC' + String(n).padStart(2, '0');
+  }
+  try {
+    const r = await api('POST', '/api/receipts', {
+      maNCC, tenNCC, soChungTu: val('rdoc'), maSP: val('rpid'),
+      soLuongSo: num('rqty'), donGiaNhap: num('rprice'), confirmNow: checked('rconfirm')
+    });
+    await refresh(); render(); toast('Đã lưu phiếu nhập ' + r.id);
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function confirmReceipt(id) {
+  try {
+    await api('POST', `/api/receipts/${encodeURIComponent(id)}/confirm`);
+    await refresh(); render(); toast('Đã xác nhận nhập kho ' + id + ' và tăng tồn.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function cancelReceipt(id) {
+  try {
+    await api('POST', `/api/receipts/${encodeURIComponent(id)}/cancel`);
+    await refresh(); render(); toast('Đã hủy phiếu nhập ' + id);
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Xác nhận giao hàng ====================
+function deliveryView() {
+  const q = ui.q || '';
+  const list = state.exports.filter(x => match(x.id, q) || match(x.invoice, q));
+  return card('Phiếu xuất từ hóa đơn hoàn tất', `<div class="toolbar">${filterInput('deliveryq', 'Mã phiếu xuất hoặc hóa đơn', q, 'searchDelivery()')}${btn('Tra cứu', 'searchDelivery()', 'primary')}</div>${table(['Phiếu xuất', 'Hóa đơn', 'Sản phẩm', 'Trạng thái', 'Thao tác'], list.map(x => {
+    const inv = state.invoices.find(i => i.id === x.invoice);
+    return [esc(x.id), esc(x.invoice), esc(inv ? inv.lines.map(l => l.id + ' × ' + l.qty).join(', ') : '—'), status(x.status), btn('Mở phiếu', act('deliveryDetail', x.id), 'small')];
+  }))}${notice('Xác nhận giao hàng không làm thay đổi số lượng tồn kho.')}`);
+}
+function searchDelivery() { ui.q = val('deliveryq'); render(); }
+function deliveryDetail(xid) {
+  const x = state.exports.find(z => z.id === xid);
+  const inv = state.invoices.find(i => i.id === x.invoice);
+  modal('Phiếu xuất ' + x.id, `${status(x.status)}<p class="muted" style="margin:10px 0">Hóa đơn ${esc(x.invoice)} · ${esc(inv?.customerName || 'Khách lẻ')}</p>${inv ? table(['Sản phẩm', 'Số lượng'], inv.lines.map(l => [esc(l.name), l.qty])) : ''}${timeline(x.history)}${x.status === 'Chờ giao' ? `${select('dresult', 'Kết quả giao', ['Giao đủ', 'Chưa giao đủ'], 'Giao đủ', 'onchange="deliveryFields()"')}<div id="dfields"></div>${btn('Lưu kết quả', act('confirmDelivery', x.id), 'primary')}` : ''}`);
+  if (x.status === 'Chờ giao') deliveryFields();
+}
+function deliveryFields() {
+  const ok = val('dresult') === 'Giao đủ';
+  $('dfields').innerHTML = ok ? field('drecipient', 'Người nhận hàng') : area('dreason', 'Lý do chưa giao đủ') + field('dnext', 'Thời điểm hẹn lại', '', 'datetime-local');
+}
+async function confirmDelivery(xid) {
+  const complete = val('dresult') === 'Giao đủ';
+  try {
+    await api('POST', `/api/exports/${encodeURIComponent(xid)}/deliver`, {
+      complete, nguoiNhan: val('drecipient'), lyDo: val('dreason'), henLai: val('dnext')
+    });
+    await refresh(); closeModal(); render(); toast('Đã ghi nhận kết quả giao hàng.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Xem báo cáo ====================
+function reportView() {
+  const kind = ui.kind || 'Doanh thu', from = ui.from || today().slice(0, 8) + '01', to = ui.to || today();
+  const body = `<div class="row"><div class="grow">${select('reportkind', 'Loại báo cáo', ['Doanh thu', 'Hàng bán', 'Tồn hiện tại'], kind, 'onchange="reportFields()"')}</div><div id="reportdates" class="row" style="flex:2;${kind === 'Tồn hiện tại' ? 'display:none' : ''}"><div class="grow">${field('reportfrom', 'Từ ngày', from, 'date')}</div><div class="grow">${field('reportto', 'Đến ngày', to, 'date')}</div></div><div style="margin-bottom:13px">${btn('Tạo báo cáo', 'runReport()', 'primary')}</div></div>`;
+  return card('Tham số báo cáo', body) + (ui.report ? renderReport(ui.report) : notice('Chọn loại báo cáo và kỳ cần xem, sau đó bấm Tạo báo cáo.'));
+}
+function reportFields() { $('reportdates').style.display = val('reportkind') === 'Tồn hiện tại' ? 'none' : 'flex'; }
+async function runReport() {
+  const k = val('reportkind'), f = val('reportfrom'), t = val('reportto');
+  try {
+    const r = await api('GET', `/api/reports?kind=${encodeURIComponent(k)}&from_date=${encodeURIComponent(f)}&to_date=${encodeURIComponent(t)}`);
+    ui = { kind: k, from: f, to: t, report: r }; render();
+  } catch (e) { toast(e.message, 'bad'); }
+}
+function renderReport(r) {
+  if (r.kind === 'Tồn hiện tại') {
+    return `<div class="grid3" style="margin-bottom:18px">${metric('Mặt hàng', r.items.length)}${metric('Tổng số lượng tồn', r.items.reduce((a, p) => a + p.stock, 0))}${metric('Hết tồn', r.items.filter(p => p.stock === 0).length)}</div>${card('Danh mục và tồn kho hiện tại', table(['Mã', 'Sản phẩm', 'Nhóm', 'Tồn hiện tại', 'Trạng thái'], r.items.map(p => [esc(p.id), esc(p.name), esc(p.group), p.stock, status(p.status)])))}`;
+  }
+  if (!r.sources.length) return notice('Kỳ báo cáo chưa có giao dịch hoàn tất.', 'warn');
+  const sum = r.sources.reduce((a, i) => a + i.total, 0);
+  const qty = r.sources.reduce((a, i) => a + i.qty, 0);
+  const max = Math.max(...r.byDay.map(d => d.revenue), 1);
+  return `<div class="grid3" style="margin-bottom:18px">${metric('Doanh thu', money(sum), 'Hóa đơn hoàn tất')}${metric('Giao dịch', r.sources.length, 'Trong kỳ')}${metric('Hàng đã bán', qty, 'Số lượng')}</div>${r.kind === 'Doanh thu' ? card('Doanh thu theo ngày', r.byDay.map(d => `<div style="margin-bottom:14px"><div class="line"><span>${esc(d.day)} (${d.count} HĐ)</span><strong>${money(d.revenue)}</strong></div><div class="bar"><span style="width:${d.revenue / max * 100}%"></span></div></div>`).join('')) : card('Sản phẩm đã bán', table(['Mã', 'Tên', 'Số lượng', 'Doanh thu'], r.byProduct.map(x => [esc(x.id), esc(x.name), x.qty, money(x.revenue)])))}${card('Nguồn đối chiếu · Hóa đơn hoàn tất', table(['Mã hóa đơn', 'Thời điểm', 'Tổng tiền', 'SL'], r.sources.map(i => [esc(i.id), esc(date(i.time)), money(i.total), i.qty])))}`;
+}
+
+// ==================== Quản lý tài khoản & phân quyền ====================
+function accountsView() {
+  return card('Tài khoản nội bộ', table(['Tên đăng nhập', 'Mã NV', 'Nhân viên', 'Vai trò', 'Trạng thái', 'Thao tác'], state.users.map(u => [esc(u.id), esc(u.maNV), esc(u.name), esc(u.roleName), status(u.active ? 'Hoạt động' : 'Khóa'), btn('Cập nhật', act('accountEdit', u.id), 'small')])), btn('+ Tạo tài khoản', "accountEdit('')", 'primary'))
+    + card('Phân quyền theo vai trò', table(['Vai trò', 'Chức năng được cấp'], Object.entries(rights).map(([r, c]) => [esc(roleNames[r]), `<span class="wrap">${esc(c.map(x => names[x]).join(', '))}</span>`])))
+    + card('Nhật ký hoạt động', table(['Thời điểm', 'Người thực hiện', 'Nội dung'], state.audit.slice(0, 20).map(a => [esc(date(a.time)), esc(a.by), esc(a.text)])));
+}
+function accountEdit(uid) {
+  const u = state.users.find(x => x.id === uid);
+  modal(u ? 'Cập nhật tài khoản' : 'Tạo tài khoản', `${field('aid', 'Tên đăng nhập', u?.id || '', 'text', u ? 'readonly' : '')}${field('aname', 'Họ tên nhân viên', u?.name || '')}${select('arole', 'Vai trò', Object.entries(roleNames), u?.role || 'sales')}${select('astatus', 'Trạng thái', [['yes', 'Hoạt động'], ['no', 'Khóa']], u && !u.active ? 'no' : 'yes')}${field('apass', u ? 'Mật khẩu mới (bỏ trống nếu không đổi)' : 'Mật khẩu (tối thiểu 6 ký tự)', '', 'password', 'autocomplete="new-password"')}${notice('Không hiển thị mật khẩu đã lưu. Không được khóa hoặc hạ quyền quản lý hoạt động cuối cùng.')}${btn('Lưu tài khoản', act('accountSave', uid), 'primary')}`);
+}
+async function accountSave(uid) {
+  const payload = { username: val('aid'), hoTen: val('aname'), role: val('arole'), active: val('astatus') === 'yes', password: $('apass').value };
+  try {
+    if (uid) await api('PUT', `/api/accounts/${encodeURIComponent(uid)}`, payload);
+    else await api('POST', '/api/accounts', payload);
+    await refresh(); closeModal(); render(); toast('Đã lưu tài khoản.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Quản lý khách hàng ====================
+function customerView() {
+  const q = ui.q || '';
+  const list = state.customers.filter(c => [c.id, c.name, c.phone].some(x => match(x, q)));
+  return card('Hồ sơ khách hàng', `<div class="toolbar">${filterInput('cq', 'Mã, tên hoặc số điện thoại', q, 'customerSearch()')}${btn('Tra cứu', 'customerSearch()', 'primary')}</div>${table(['Mã KH', 'Họ tên', 'Số điện thoại', 'Địa chỉ', 'Thao tác'], list.map(c => [esc(c.id), esc(c.name), esc(c.phone), esc(c.address || '—'), `<div class="actions">${btn('Hồ sơ & lịch sử', act('customerDetail', c.id), 'small')}${btn('Cập nhật', act('customerEdit', c.id), 'small')}</div>`]))}${notice('Khách lẻ không bắt buộc tạo hồ sơ. Không tự gộp hồ sơ khi nghi trùng số điện thoại.')}`, btn('+ Thêm khách hàng', "customerEdit('')", 'primary'));
+}
+function customerSearch() { ui.q = val('cq'); render(); }
+function customerDetail(cid) {
+  const c = state.customers.find(x => x.id === cid);
+  const list = state.invoices.filter(i => i.customer === cid && i.status === 'Hoàn tất');
+  modal('Hồ sơ ' + c.id, `<h2>${esc(c.name)}</h2><div class="line"><span>Số điện thoại</span>${esc(c.phone)}</div><div class="line"><span>Địa chỉ</span>${esc(c.address || '—')}</div><h3 style="margin:18px 0 10px">Lịch sử giao dịch hoàn tất</h3>${table(['Hóa đơn', 'Thời điểm', 'Sản phẩm', 'Tổng tiền'], list.map(i => [esc(i.id), esc(date(i.completed)), esc(i.lines.map(l => l.id + ' × ' + l.qty).join(', ')), money(i.total)]))}`);
+}
+function customerEdit(cid) {
+  const c = state.customers.find(x => x.id === cid);
+  modal(c ? 'Cập nhật khách hàng' : 'Thêm hồ sơ khách hàng', `${field('cname', 'Họ tên', c?.name || '')}${field('cphone', 'Số điện thoại', c?.phone || '', 'tel')}${field('caddr', 'Địa chỉ (không bắt buộc)', c?.address || '')}${check('cconsent', 'Khách hàng đồng ý tạo/cập nhật hồ sơ')}${btn('Lưu hồ sơ', act('customerSave', cid), 'primary')}`);
+}
+async function customerSave(cid) {
+  const payload = { hoTen: val('cname'), soDienThoai: val('cphone'), diaChi: val('caddr'), consent: checked('cconsent') };
+  try {
+    if (cid) await api('PUT', `/api/customers/${encodeURIComponent(cid)}`, payload);
+    else await api('POST', '/api/customers', payload);
+    await refresh(); closeModal(); render(); toast('Đã lưu hồ sơ khách hàng.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Quản lý sản phẩm ====================
+function manageProducts() {
+  const q = ui.q || '';
+  const list = state.products.filter(p => [p.id, p.name, p.group].some(x => match(x, q)));
+  return card('Danh mục sản phẩm', `<div class="toolbar">${filterInput('mpq', 'Mã, tên hoặc nhóm', q, 'manageSearch()')}${btn('Tìm kiếm', 'manageSearch()', 'primary')}</div>${table(['Mã SP', 'Tên sản phẩm', 'Nhóm', 'Giá hiện hành', 'Tồn', 'Trạng thái', 'Thao tác'], list.map(p => [esc(p.id), esc(p.name), esc(p.group), money(p.price), p.stock, status(p.active ? 'Đang bán' : 'Ngừng bán'), btn('Cập nhật', act('editProduct', p.id), 'small')]))}${notice('Không sửa tồn kho trực tiếp và không xóa vật lý sản phẩm. Đơn giá trên các hóa đơn đã hoàn tất luôn được giữ nguyên.')}`, btn('+ Thêm sản phẩm', "editProduct('')", 'primary'));
+}
+function manageSearch() { ui.q = val('mpq'); render(); }
+function editProduct(pid) {
+  const p = prod(pid);
+  modal(p ? 'Cập nhật sản phẩm' : 'Thêm sản phẩm', `${field('pid', 'Mã sản phẩm', p?.id || '', 'text', p ? 'readonly' : '')}${field('pname', 'Tên sản phẩm', p?.name || '')}${field('pgroup', 'Nhóm sản phẩm', p?.group || '')}${area('pspec', 'Thông số kỹ thuật', p?.spec || '')}${field('pprice', 'Giá bán (VNĐ)', p?.price ?? 0, 'number', 'min="0" step="1"')}${select('pstatus', 'Trạng thái', [['yes', 'Đang bán'], ['no', 'Ngừng bán']], p && !p.active ? 'no' : 'yes')}${notice(p ? 'Tồn sổ: ' + p.stock + ' (chỉ đọc; điều chỉnh qua kiểm kê).' : 'Sản phẩm mới có tồn kho ban đầu bằng 0; nhập hàng qua chức năng Nhập kho.')}${btn('Lưu sản phẩm', act('saveProduct', pid), 'primary')}`);
+}
+async function saveProduct(pid) {
+  const payload = { maSP: val('pid'), tenSP: val('pname'), nhomHang: val('pgroup'), thongSo: val('pspec'), giaBan: num('pprice'), active: val('pstatus') === 'yes' };
+  try {
+    if (pid) await api('PUT', `/api/products/${encodeURIComponent(pid)}`, payload);
+    else await api('POST', '/api/products', payload);
+    await refresh(); closeModal(); render(); toast('Đã lưu danh mục sản phẩm.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Tra cứu và đối chiếu hóa đơn ====================
+function findInvoices(q) {
+  return state.invoices.filter(i => i.status === 'Hoàn tất' && q && [i.id, i.customerName, i.customerPhone, i.customer, i.completed.slice(0, 10)].some(x => match(x, q)));
+}
+function invoiceLookup() {
+  const list = findInvoices(ui.q || '');
+  const sv = current().role === 'service';
+  return card('Tra cứu chứng từ bán', `<div class="toolbar">${filterInput('iq', 'Mã hóa đơn, khách, điện thoại hoặc ngày YYYY-MM-DD', ui.q, 'lookupSearch()')}${btn('Tra cứu', 'lookupSearch()', 'primary')}</div>${sv ? notice('Nhân viên dịch vụ chỉ xem căn cứ mua và sản phẩm phục vụ bảo hành.') : notice('Chỉ tra cứu hóa đơn đã hoàn tất. Không sửa dữ liệu giao dịch.')}${ui.q ? table(sv ? ['Hóa đơn', 'Ngày mua', 'Sản phẩm', 'Thao tác'] : ['Hóa đơn', 'Ngày mua', 'Khách hàng', 'Tổng tiền', 'Thao tác'], list.map(i => sv ? [esc(i.id), esc(date(i.completed)), esc(i.lines.map(l => l.id).join(', ')), btn('Đối chiếu', act('invoiceDetail', i.id), 'small')] : [esc(i.id), esc(date(i.completed)), esc(i.customerName), money(i.total), btn('Đối chiếu', act('invoiceDetail', i.id), 'small')])) : notice('Nhập căn cứ giao dịch để bắt đầu.')}${ui.q && !list.length ? notice('Không tìm thấy. Hướng dẫn người yêu cầu cung cấp căn cứ khác.', 'warn') : ''}`);
+}
+function lookupSearch() { ui.q = val('iq'); render(); }
+function invoiceDetail(iid) {
+  const i = state.invoices.find(x => x.id === iid && x.status === 'Hoàn tất'); if (!i) return;
+  const sv = current().role === 'service';
+  modal('Đối chiếu hóa đơn ' + i.id, `<div class="line"><span>Ngày mua</span>${esc(date(i.completed))}</div><div class="line"><span>Trạng thái</span>${status(i.status)}</div>${sv ? '' : `<div class="line"><span>Khách hàng</span>${esc(i.customerName)}</div><div class="line"><span>Tổng tiền / Thanh toán</span>${money(i.total)} / ${esc(i.method)}</div>`}${table(sv ? ['Mã', 'Sản phẩm', 'SL'] : ['Mã', 'Sản phẩm', 'SL', 'Đơn giá'], i.lines.map(l => sv ? [esc(l.id), esc(l.name), l.qty] : [esc(l.id), esc(l.name), l.qty, money(l.price)]))}<h3 style="margin:16px 0 10px">Ghi nhận kết quả đối chiếu</h3>${select('icresult', 'Kết quả', ['Khớp chứng từ', 'Yêu cầu làm rõ'])}${area('icnote', 'Căn cứ / nội dung sai lệch')}${btn('Lưu kết quả đối chiếu', act('saveInvoiceCheck', iid), 'primary')} ${sv ? btn('Tiếp nhận bảo hành', act('fromInvoice', iid), 'soft') : ''}<h3 style="margin:15px 0 8px">Lịch sử đối chiếu</h3>${table(['Thời điểm', 'Kết quả', 'Nhân viên', 'Ghi chú'], state.checks.filter(c => c.invoice === iid).map(c => [esc(date(c.time)), esc(c.result), esc(c.by), esc(c.note)]))}`);
+}
+async function saveInvoiceCheck(iid) {
+  try {
+    await api('POST', `/api/invoices/${encodeURIComponent(iid)}/check`, { result: val('icresult'), note: val('icnote') });
+    await refresh(); closeModal(); toast('Đã lưu kết quả đối chiếu.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+function fromInvoice(iid) {
+  if (val('icresult') === 'Yêu cầu làm rõ') { toast('Cần làm rõ chứng từ trước.', 'bad'); return; }
+  go('10'); ui.iid = iid; ui.q = iid; render();
+}
+
+// ==================== Tiếp nhận bảo hành ====================
+function warrantyIntake() {
+  const inv = state.invoices.find(i => i.id === ui.iid && i.status === 'Hoàn tất');
+  const list = findInvoices(ui.q || '');
+  return `<div class="steps"><span class="step ${inv ? 'done' : 'active'}">01 · Căn cứ mua</span><span class="step ${inv ? 'active' : ''}">02 · Đối chiếu thiết bị</span><span class="step">03 · Lập phiếu</span></div>${card('1. Tra cứu hóa đơn hoàn tất', `<div class="toolbar">${filterInput('wq', 'Mã hóa đơn hoặc căn cứ mua', ui.q, 'warrantySearch()')}${btn('Tra cứu', 'warrantySearch()', 'primary')}</div>${ui.q ? table(['Hóa đơn', 'Ngày mua', 'Sản phẩm', 'Thao tác'], list.map(i => [esc(i.id), esc(date(i.completed)), esc(i.lines.map(l => l.id + ' × ' + l.qty).join(', ')), btn(inv?.id === i.id ? 'Đã chọn' : 'Chọn hóa đơn', act('chooseWarrantyInvoice', i.id), 'small', inv?.id === i.id)])) : notice('Nhập mã hóa đơn hoặc thông tin mua hàng để chọn chứng từ.')}`)}${inv ? card('2. Thông tin tiếp nhận · ' + inv.id, `<div class="grid2"><div>${select('wline', 'Dòng sản phẩm', inv.lines.map(l => [l.id, l.id + ' · ' + l.name]))}${field('wserial', 'Serial thiết bị (nếu có)')}${field('wcontact', 'Thông tin liên hệ (Tên - SĐT)', (inv.customerName && inv.customerPhone) ? inv.customerName + ' - ' + inv.customerPhone : '')}${select('wdv', 'Đơn vị bảo hành (không bắt buộc lúc nhận)', unitOpts())}</div><div>${area('wfault', 'Mô tả lỗi và tình trạng thiết bị')}${area('wbasis', 'Căn cứ mua và điều kiện bảo hành đã đối chiếu')}${field('wappointment', 'Mốc hẹn (nếu có)', '', 'datetime-local')}${check('wverified', 'Đã xác minh chứng từ, điều kiện, khách và thiết bị')}</div></div>${notice('Phiếu được tạo ở trạng thái Đã tiếp nhận và không làm thay đổi tồn kho bán.')}${btn('Xác nhận tiếp nhận', 'createWarranty()', 'primary')}`) : ''}`;
+}
+function warrantySearch() { ui.q = val('wq'); ui.iid = null; render(); }
+function chooseWarrantyInvoice(iid) { ui.iid = iid; render(); }
+async function createWarranty() {
+  try {
+    const r = await api('POST', '/api/warranties', {
+      maHD: ui.iid, maSP: val('wline'), moTaLoi: val('wfault'),
+      thongTinLienHe: val('wcontact'), canCu: val('wbasis'),
+      daXacMinhDieuKien: checked('wverified'), serial: val('wserial'),
+      maDV: val('wdv'), ngayHen: val('wappointment')
+    });
+    await refresh(); ui = {}; render();
+    modal('Tiếp nhận thành công', notice('Đã tạo phiếu ' + r.id + ' ở trạng thái Đã tiếp nhận. Tồn bán không đổi.', 'ok') + btn('Mở cập nhật và trả bảo hành', "go('11')", 'primary'));
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Cập nhật và trả bảo hành ====================
+function nextWarrantyStatuses(cur) {
+  if (cur === 'Đã tiếp nhận' || cur === 'Đang xác minh') return ['Đang xác minh', 'Đã bàn giao'];
+  if (cur === 'Đã bàn giao') return ['Có kết quả'];
+  if (cur === 'Có kết quả') return ['Đã trả'];
+  return [];
+}
+function warrantyList() {
+  const q = ui.q || '';
+  const list = state.warranties.filter(w => [w.id, w.invoice, w.serial, w.contact, w.product].some(x => match(x, q)));
+  return card('Hồ sơ bảo hành', `<div class="toolbar">${filterInput('wlq', 'Mã phiếu, hóa đơn, serial hoặc liên hệ', q, 'warrantyListSearch()')}${btn('Tìm kiếm', 'warrantyListSearch()', 'primary')}</div>${table(['Mã phiếu', 'Thiết bị', 'Hóa đơn', 'Liên hệ', 'Trạng thái', 'Thao tác'], list.map(w => [esc(w.id), esc(w.product), esc(w.invoice), esc(w.contact), status(w.status), btn('Mở hồ sơ', act('warrantyUpdateDetail', w.id), 'small')]))}${notice('Trình tự xử lý: Đã tiếp nhận → Đang xác minh / Đã bàn giao → Có kết quả → Đã trả.')}`);
+}
+function warrantyListSearch() { ui.q = val('wlq'); render(); }
+function warrantySummary(w) {
+  return `<div class="line"><span>Trạng thái</span>${status(w.status)}</div><div class="line"><span>Thiết bị</span>${esc(w.pid + ' · ' + w.product)}</div><div class="line"><span>Serial</span>${esc(w.serial || 'Chưa có')}</div><div class="line"><span>Hóa đơn</span>${esc(w.invoice)}</div><div class="line"><span>Đơn vị bảo hành</span>${esc(w.unitName || 'Chưa chọn')}</div><div class="line"><span>Mốc hẹn</span>${esc(date(w.appointment))}</div><div class="line"><span>Ngày trả</span>${esc(date(w.returnedAt))}</div><h3 style="margin:16px 0 10px">Lịch sử bảo hành</h3>${timeline(w.history)}`;
+}
+function warrantyUpdateDetail(wid) {
+  const w = state.warranties.find(x => x.id === wid); if (!w) return;
+  const nextOpts = nextWarrantyStatuses(w.status);
+  modal('Hồ sơ ' + w.id, warrantySummary(w) + `<div class="line"><span>Liên hệ</span>${esc(w.contact)}</div><div class="line"><span>Mô tả lỗi</span>${esc(w.fault)}</div>${nextOpts.length ? `<h3 style="margin:18px 0 12px">Cập nhật trạng thái</h3>${select('wstep', 'Trạng thái mới', nextOpts, nextOpts[nextOpts.length - 1])}${select('wudv', 'Đơn vị bảo hành (bắt buộc khi Đã bàn giao)', unitOpts(), w.maDV)}${area('wresult', 'Nội dung xử lý / kết quả / người nhận trả')}${area('wevidence', 'Căn cứ xác minh')}${field('wnewappoint', 'Cập nhật mốc hẹn (nếu có)', '', 'datetime-local')}${check('wok', 'Đã xác minh hồ sơ, chứng từ và thiết bị (hoặc người nhận khi Đã trả)', true)}${btn('Lưu cập nhật', act('updateWarranty', wid), 'primary')}` : notice('Phiếu đã trả. Không thể cập nhật tiếp.', 'ok')}`);
+}
+async function updateWarranty(wid) {
+  try {
+    await api('POST', `/api/warranties/${encodeURIComponent(wid)}/update`, {
+      trangThaiMoi: val('wstep'), noiDung: val('wresult'), canCu: val('wevidence'),
+      daXacMinh: checked('wok'), maDV: val('wudv'), ngayHen: val('wnewappoint')
+    });
+    await refresh(); closeModal(); render(); toast('Đã cập nhật trạng thái bảo hành.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+// ==================== Tra cứu tiến độ bảo hành ====================
+function warrantyProgress() {
+  return `<div class="split">${card('Xác minh người yêu cầu', `${field('wpq', 'Mã phiếu bảo hành / hóa đơn / serial', ui.q || '')}${field('wpphone', 'Số điện thoại đối chiếu', ui.phone || '', 'tel')}${check('wpverified', 'Đã xác minh người yêu cầu có quyền nhận thông tin')}${btn('Tra cứu tiến độ', 'progressSearch()', 'primary')}${ui.error ? `<div style="margin-top:12px">${notice(ui.error, 'bad')}</div>` : ''}`)}${card('Nguyên tắc tra cứu', notice('Chỉ cung cấp lịch sử sau khi xác minh người yêu cầu và số điện thoại khớp hồ sơ.') + notice('Chức năng chỉ đọc; không thay đổi trạng thái phiếu.'))}</div>${ui.items?.length ? ui.items.map(w => card('Tiến độ ' + w.id, warrantySummary(w))).join('') : ''}`;
+}
+async function progressSearch() {
+  ui = { q: val('wpq'), phone: val('wpphone') };
+  try {
+    const r = await api('POST', '/api/warranties/progress', { q: ui.q, phone: ui.phone, verified: checked('wpverified') });
+    ui.items = r.items;
+  } catch (e) { ui.error = e.message; }
+  render();
+}
+
+// ==================== Kiểm kê và điều chỉnh tồn ====================
+function countView() {
+  const wh = current().role === 'warehouse';
+  return `${notice('Trình tự kiểm kê: Mở đợt & khóa phạm vi → Nhập số thực tế & gửi duyệt → Quản lý phê duyệt / từ chối → Áp dụng điều chỉnh & mở khóa.')}${card('Biên bản kiểm kê', table(['Mã', 'Nhóm SP', 'Người lập', 'Chênh lệch', 'Trạng thái', 'Người duyệt', 'Thao tác'], state.counts.map(c => [esc(c.id), esc(c.group), esc(c.by), esc(c.items.reduce((a, i) => a + Math.abs(i.diff), 0) + ' đơn vị'), status(c.status), esc(c.approver || '—'), btn('Mở biên bản', act('countDetail', c.id), 'small')])), wh ? btn('+ Mở đợt kiểm kê', 'countStart()', 'primary') : '')}`;
+}
+function countStart() {
+  modal('Mở đợt kiểm kê', `${select('kgroup', 'Nhóm sản phẩm', [['', '— Chọn nhóm —'], ...new Set(state.products.map(p => p.group))])}${area('kbasis', 'Ghi chú / căn cứ đợt kiểm kê')}${notice('Mở đợt sẽ tạm khóa biến động tồn kho cho toàn bộ sản phẩm trong nhóm đã chọn.', 'warn')}${btn('Mở đợt & khóa phạm vi', 'createCount()', 'primary')}`);
+}
+async function createCount() {
+  try {
+    const r = await api('POST', '/api/counts/start', { nhomHang: val('kgroup'), lyDo: val('kbasis') });
+    await refresh(); closeModal(); render(); countDetail(r.id);
+  } catch (e) { toast(e.message, 'bad'); }
+}
+function countDetail(cid) {
+  const c = state.counts.find(x => x.id === cid); if (!c) return;
+  const wh = current().role === 'warehouse';
+  const edit = wh && c.status === 'Đang kiểm kê';
+  modal('Biên bản ' + c.id, `<div class="line"><span>Nhóm / Người lập</span>${esc(c.group + ' / ' + c.by)}</div><div class="line"><span>Trạng thái</span>${status(c.status)}</div><div class="line"><span>Người duyệt</span>${esc(c.approver || '—')}</div><div class="line"><span>Lý do chênh lệch</span>${esc(c.basis || '—')}</div>${table(['Sản phẩm', 'Tồn sổ', 'Thực tế', 'Chênh lệch'], c.items.map((i, n) => [esc(i.id + ' · ' + i.name), i.book, edit ? `<input class="inline" style="width:90px" id="ka${n}" type="number" min="0" step="1" value="${esc(i.actual)}" oninput="countDiff(${n},${i.book})">` : esc(i.actual), `<span id="kd${n}">${i.actual - i.book}</span>`]))}${edit ? `${area('klydo', 'Lý do chênh lệch (bắt buộc nếu có chênh lệch)', c.basis)}${btn('Lưu kiểm đếm & gửi duyệt', act('submitCount', cid), 'primary')}` : ''}${!wh && c.status === 'Chờ duyệt' ? `<div class="actions" style="margin-top:14px">${btn('Phê duyệt', `reviewCount(${JSON.stringify(cid)}, true)`, 'primary')}${btn('Từ chối & mở khóa', `reviewCount(${JSON.stringify(cid)}, false)`, 'danger')}</div>` : ''}${wh && c.status === 'Đã duyệt' ? `${notice('Biên bản đã duyệt. Áp dụng một lần để cập nhật tồn sổ và mở khóa phạm vi.', 'warn')}${btn('Áp dụng điều chỉnh', act('applyCount', cid), 'primary')}` : ''}`);
+}
+function countDiff(n, book) { const q = num('ka' + n); $('kd' + n).textContent = Number.isInteger(q) ? (q - book) : '—'; }
+async function submitCount(cid) {
+  const c = state.counts.find(x => x.id === cid);
+  const items = c.items.map((i, n) => ({ maSP: i.id, soLuongThucTe: num('ka' + n) }));
+  if (items.some(x => !Number.isInteger(x.soLuongThucTe) || x.soLuongThucTe < 0)) { toast('Số lượng thực tế phải là số nguyên không âm.', 'bad'); return; }
+  try {
+    await api('POST', `/api/counts/${encodeURIComponent(cid)}/submit`, { lyDo: val('klydo'), items });
+    await refresh(); closeModal(); render(); toast('Đã gửi duyệt biên bản ' + cid);
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function reviewCount(cid, chapNhan) {
+  try {
+    await api('POST', `/api/counts/${encodeURIComponent(cid)}/review`, { chapNhan });
+    await refresh(); closeModal(); render(); toast(chapNhan ? 'Đã phê duyệt biên bản.' : 'Đã từ chối và mở khóa phạm vi.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+async function applyCount(cid) {
+  try {
+    await api('POST', `/api/counts/${encodeURIComponent(cid)}/apply`);
+    await refresh(); closeModal(); render(); toast('Đã áp dụng điều chỉnh tồn và mở khóa phạm vi.');
+  } catch (e) { toast(e.message, 'bad'); }
+}
+
+const views = {
+  '01': catalog, '02': invoiceView, '03': stockView, '04': receiptView, '05': deliveryView,
+  '06': reportView, '07': accountsView, '08': customerView, '09': manageProducts,
+  '10': warrantyIntake, '11': warrantyList, '12': countView, '14': invoiceLookup, '15': warrantyProgress
+};
+
+(async () => {
+  if (token) {
+    try { await refresh(); page = 'home'; } catch { token = ''; sessionStorage.removeItem('sunhouse_token'); }
+  }
+  render();
+})();
+
 </script></body></html>
